@@ -1,0 +1,306 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.293,
+            0.085,
+            0.707,
+            0.098
+          ],
+          "content": "S.V. Kuzmin, D.G.C. McKeon / Physics Letters B 596 (2004) 301–305"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.891,
+            0.085,
+            0.917,
+            0.097
+          ],
+          "content": "303"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.121,
+            0.918,
+            0.154
+          ],
+          "content": "For consistency, the time derivative of the constraints of (10) must vanish and hence they must have vanishing Poisson bracket with $H$. Using the fundamental Poisson brackets"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.121,
+            0.161,
+            0.916,
+            0.182
+          ],
+          "content": "\\left[ U (x), \\Pi^ {U} (y) \\right] = \\delta (x - y),\\tag{13}",
+          "image_source": "images/page_0_equation_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.077,
+            0.188,
+            0.672,
+            0.205
+          ],
+          "content": "etc., we find that the primary constraints of (10) imply the secondary constraints"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.123,
+            0.212,
+            0.916,
+            0.232
+          ],
+          "content": "(\\Sigma , \\Sigma_ {i}) = \\big (- \\partial_ {k} \\Pi_ {k} ^ {V}, \\varepsilon^ {i j k} \\partial_ {j} \\big (\\Pi_ {k} ^ {B} - m V _ {k} \\big) - \\mu^ {2} B _ {i} \\big).\\tag{14}",
+          "image_source": "images/page_0_equation_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.24,
+            0.918,
+            0.288
+          ],
+          "content": "If $\\mu^2 = 0$ (the Cremmer-Scherk model Lagrangian [1]), the constraints of (14) would become reducible as then $\\partial_i\\Sigma_i = 0$ and only the transverse portions of $\\Sigma_{i}$ are constraints. Furthermore, with $\\mu^2\\neq 0$, the requirement $\\dot{\\Sigma}_i = 0$ leads to a tertiary constraint"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.123,
+            0.297,
+            0.916,
+            0.316
+          ],
+          "content": "T _ {k} \\equiv \\mu^ {2} \\Pi_ {k} ^ {B} = 0\\tag{15}",
+          "image_source": "images/page_0_equation_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.323,
+            0.487,
+            0.339
+          ],
+          "content": "with $\\Sigma_{i}$ and $T_{k}$ constituting second class constraints as"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.122,
+            0.348,
+            0.916,
+            0.367
+          ],
+          "content": "\\big [ T _ {k} (x), \\Sigma_ {i} (y) \\big ] = \\mu^ {4} \\delta_ {i k} \\delta (x - y).\\tag{16}",
+          "image_source": "images/page_0_equation_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.076,
+            0.373,
+            0.919,
+            0.471
+          ],
+          "content": "All other constraints are first class and no further constraints need to be imposed for consistency. There are consequently five first class constraints $(\\varPhi^U,\\varPhi_k^A$ and $\\Sigma)$ and six second class constraints $(\\Sigma_{i}$ and $T_{k})$. The constraints $\\varPhi^{U}$ and $\\Sigma$ correspond to the usual gauge transformations $\\delta W_0 = \\partial_0\\Omega$, $\\delta W_i = \\partial_i\\Omega$ associated with a gauge field $W_{\\mu}$, while $\\varPhi_k^A$ is associated with the fact that in (12) $A_{k}$ acts merely as a Lagrange multiplier (i.e., it is not dynamical) and hence its value is completely arbitrary. Suitable gauge conditions associated with the first class constraints are"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.123,
+            0.479,
+            0.917,
+            0.5
+          ],
+          "content": "\\left(\\gamma^ {U}, \\gamma_ {k} ^ {A}, \\gamma^ {V}\\right) = (U, A _ {k}, \\partial_ {k} V _ {k}) = 0.\\tag{17}",
+          "image_source": "images/page_0_equation_11.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.077,
+            0.506,
+            0.743,
+            0.523
+          ],
+          "content": "From (10), (14), (15) and (17) it is evident that the only dynamical degrees of freedom are"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.123,
+            0.53,
+            0.916,
+            0.55
+          ],
+          "content": "V _ {i} ^ {T} \\equiv \\left(\\delta_ {i j} - \\partial_ {i} \\partial_ {j} / \\partial^ {2}\\right) V _ {j}.\\tag{18}",
+          "image_source": "images/page_0_equation_13.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.077,
+            0.557,
+            0.918,
+            0.59
+          ],
+          "content": "We can verify this directly by explicitly eliminating the non-physical degrees of freedom in (4). First, one decomposes $V_{k}$, $A_{k}$ and $B_{k}$ into transverse $(T)$ and longitudinal $(L)$ parts where"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.123,
+            0.597,
+            0.916,
+            0.614
+          ],
+          "content": "\\nabla \\times \\mathbf {V} ^ {L} \\equiv 0 \\equiv \\nabla \\cdot \\mathbf {V} ^ {T},\\tag{19}",
+          "image_source": "images/page_0_equation_15.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.624,
+            0.247,
+            0.638
+          ],
+          "content": "etc., (4) now becomes"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.121,
+            0.646,
+            0.916,
+            0.691
+          ],
+          "content": "\\begin{array}{r l} 2 L = & \\left(\\dot {\\mathbf {B}} ^ {L}\\right) ^ {2} - \\left(\\nabla \\cdot \\mathbf {B} ^ {L}\\right) ^ {2} + \\left[ \\dot {\\mathbf {B}} ^ {T} - \\nabla \\times \\mathbf {A} ^ {T} \\right] ^ {2} + \\left(\\dot {\\mathbf {V}} ^ {T}\\right) ^ {2} - \\left(\\nabla \\times \\mathbf {V} ^ {T}\\right) ^ {2} + \\left[ \\dot {\\mathbf {V}} ^ {L} - \\nabla U \\right] ^ {2} \\\\ & + 2 m \\left[ \\mathbf {V} ^ {T} \\cdot \\left(\\nabla \\times \\mathbf {A} ^ {T}\\right) + \\mathbf {B} ^ {L} \\cdot \\dot {\\mathbf {V}} ^ {L} + \\mathbf {B} ^ {T} \\cdot \\dot {\\mathbf {V}} ^ {T} - \\mathbf {B} ^ {L} \\cdot \\nabla U \\right] + 2 \\mu^ {2} \\left[ \\mathbf {A} ^ {T} \\cdot \\mathbf {B} ^ {T} + \\mathbf {A} ^ {L} \\cdot \\mathbf {B} ^ {L} \\right]. \\end{array}\\tag{20}",
+          "image_source": "images/page_0_equation_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.698,
+            0.55,
+            0.715
+          ],
+          "content": "The equations of motion for $\\mathbf{A}^L$ and $U$, respectively, imply that"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.122,
+            0.723,
+            0.916,
+            0.741
+          ],
+          "content": "\\mathbf {B} ^ {L} = 0 = \\dot {\\mathbf {V}} ^ {L} - \\nabla U,\\tag{21}",
+          "image_source": "images/page_0_equation_19.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.077,
+            0.749,
+            0.204,
+            0.764
+          ],
+          "content": "reducing (20) to"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.121,
+            0.772,
+            0.916,
+            0.794
+          ],
+          "content": "2 L = \\left(\\dot {\\mathbf {V}} ^ {T}\\right) ^ {2} - \\left(\\nabla \\times \\mathbf {V} ^ {T}\\right) ^ {2} + \\left[ \\dot {\\mathbf {B}} ^ {T} - \\nabla \\times \\mathbf {A} ^ {T} \\right] ^ {2} + 2 m \\mathbf {V} ^ {T} \\cdot \\left(\\nabla \\times \\mathbf {A} ^ {T}\\right) + 2 m \\mathbf {B} ^ {T} \\cdot \\dot {\\mathbf {V}} ^ {T} + 2 \\mu^ {2} \\mathbf {A} ^ {T} \\cdot \\mathbf {B} ^ {T}.\\tag{22}",
+          "image_source": "images/page_0_equation_21.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.801,
+            0.127,
+            0.814
+          ],
+          "content": "Since"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.122,
+            0.823,
+            0.916,
+            0.845
+          ],
+          "content": "\\mathbf {A} ^ {T} \\cdot \\mathbf {B} ^ {T} = - \\left(\\nabla \\times \\mathbf {A} ^ {T}\\right) \\cdot \\left(\\nabla^ {2}\\right) ^ {- 1} \\left(\\nabla \\times \\mathbf {B} ^ {T}\\right),\\tag{23}",
+          "image_source": "images/page_0_equation_23.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.852,
+            0.421,
+            0.868
+          ],
+          "content": "we can eliminate $\\nabla \\times \\mathbf{A}^T$ from (22) to obtain"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.123,
+            0.876,
+            0.916,
+            0.897
+          ],
+          "content": "\\boldsymbol {\\nabla} \\times \\mathbf {A} ^ {T} = \\dot {\\mathbf {B}} ^ {T} - m \\mathbf {V} ^ {T} + \\mu^ {2} \\big (\\boldsymbol {\\nabla} ^ {2} \\big) ^ {- 1} \\big (\\boldsymbol {\\nabla} \\times \\mathbf {B} ^ {T} \\big).\\tag{24}",
+          "image_source": "images/page_0_equation_25.jpg"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 546.1199951171875,
+          "height_pt": 741.239990234375
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

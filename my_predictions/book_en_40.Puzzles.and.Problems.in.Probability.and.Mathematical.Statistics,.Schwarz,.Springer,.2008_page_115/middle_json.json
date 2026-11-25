@@ -1,0 +1,512 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 441.0,
+          "height_pt": 666.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.718,
+            0.049,
+            0.81,
+            0.064
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Solutions"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.845,
+            0.05,
+            0.881,
+            0.063
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "105"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.081,
+            0.882,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The last two expectations in this expression are known from the basic result about "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathsf{E}[\\mathbf{U}]"
+            },
+            {
+              "type": "text",
+              "content": " so that the only really new part concerns the expectation of the product UV. Now, by the definition of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}"
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{V}"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.296,
+            0.148,
+            0.7,
+            0.168
+          ],
+          "image_path": "images/page_0_equation_3.jpg",
+          "content": "\\mathbf {U V} = \\exp (\\mathbf {X}) \\cdot \\exp (\\mathbf {Y}) = \\exp (\\mathbf {X} + \\mathbf {Y})"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.182,
+            0.882,
+            0.236
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Let the rv "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{S} = \\mathbf{X} + \\mathbf{Y}"
+            },
+            {
+              "type": "text",
+              "content": ". Clearly, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{S}"
+            },
+            {
+              "type": "text",
+              "content": " is normally distributed, with mean "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu_s = \\mu_x + \\mu_y"
+            },
+            {
+              "type": "text",
+              "content": " and variance "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma_s^2 = \\sigma_x^2 + \\sigma_y^2 + 2\\varrho \\sigma_x \\sigma_y"
+            },
+            {
+              "type": "text",
+              "content": ". It then follows from the basic result about "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathsf{E}[\\mathbf{U}]"
+            },
+            {
+              "type": "text",
+              "content": " that"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.362,
+            0.249,
+            0.63,
+            0.311
+          ],
+          "image_path": "images/page_0_equation_5.jpg",
+          "content": "\\begin{array}{r l} \\mathsf {E} [ \\mathbf {U V} ] & = \\mathsf {E} [ \\exp (\\mathbf {S}) ] \\\\ & = \\exp \\left(\\mu_ {s} + \\frac {1}{2} \\sigma_ {s} ^ {2}\\right) \\end{array}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.323,
+            0.882,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Putting together this result — with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu_s, \\sigma_s"
+            },
+            {
+              "type": "text",
+              "content": " expressed in terms of the original parameters as earlier — and the previously known facts about the means and variances of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}, \\mathbf{V}"
+            },
+            {
+              "type": "text",
+              "content": ", the correlation coefficient is, after slight simplification, found to be"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.274,
+            0.405,
+            0.718,
+            0.456
+          ],
+          "image_path": "images/page_0_equation_7.jpg",
+          "content": "\\mathrm{corr} (\\mathbf {U}, \\mathbf {V}) = \\frac {\\exp (\\varrho \\sigma_ {x} \\sigma_ {y}) - 1}{\\sqrt {\\left[ \\exp (\\sigma_ {x} ^ {2}) - 1 \\right] \\left[ \\exp (\\sigma_ {y} ^ {2}) - 1 \\right]}}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.467,
+            0.883,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note that the correlation between "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{V}"
+            },
+            {
+              "type": "text",
+              "content": " is completely independent of the means of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{Y}"
+            },
+            {
+              "type": "text",
+              "content": ". As explained earlier, the exponentiation turns the location parameters "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mu_x, \\mu_y"
+            },
+            {
+              "type": "text",
+              "content": " of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{Y}"
+            },
+            {
+              "type": "text",
+              "content": " into scaling factors of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{V}"
+            },
+            {
+              "type": "text",
+              "content": ". Because variations of the scaling factors generally do not change linear correlations, the result was to be expected. On the other hand, the standard deviations "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma_x, \\sigma_y"
+            },
+            {
+              "type": "text",
+              "content": " of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{Y}"
+            },
+            {
+              "type": "text",
+              "content": " turn into powers for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{V}"
+            },
+            {
+              "type": "text",
+              "content": ", which generally do influence the linear correlation coefficient."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.593,
+            0.883,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The result about the correlation of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{V}"
+            },
+            {
+              "type": "text",
+              "content": " may also be used to verify the properties we already discussed in part c. Note, in particular, that in the equal-variance case "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma_x = \\sigma_y = \\sigma"
+            },
+            {
+              "type": "text",
+              "content": " we get"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.358,
+            0.661,
+            0.635,
+            0.702
+          ],
+          "image_path": "images/page_0_equation_10.jpg",
+          "content": "\\text {corr} (\\mathbf {U}, \\mathbf {V}) = \\frac {\\exp (\\varrho \\sigma^ {2}) - 1}{\\exp (\\sigma^ {2}) - 1}"
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.113,
+            0.712,
+            0.883,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The correlation of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{V}"
+            },
+            {
+              "type": "text",
+              "content": " is shown in Figure 3.25 as a function of the correlation "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varrho"
+            },
+            {
+              "type": "text",
+              "content": " of the original rvs "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{Y}"
+            },
+            {
+              "type": "text",
+              "content": ", for three values of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma"
+            },
+            {
+              "type": "text",
+              "content": ". For "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varrho = +1"
+            },
+            {
+              "type": "text",
+              "content": ", the two correlations are identical, but for any other value the correlation between "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{U}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{V}"
+            },
+            {
+              "type": "text",
+              "content": " is weaker than that between "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{Y}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

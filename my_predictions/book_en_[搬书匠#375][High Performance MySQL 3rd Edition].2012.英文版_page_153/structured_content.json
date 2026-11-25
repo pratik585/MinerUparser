@@ -1,0 +1,187 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.161,
+            0.081,
+            0.836,
+            0.169
+          ],
+          "content": "Here's an example. Suppose you have a table with 10 million rows, which uses a couple of gigabytes on disk. It has a VARCHAR(1000) column with the utf8 character set. This can use up to 3 bytes per character, for a worst-case size of 3,000 bytes. If you mention this column in your ORDER BY clause, a query against the whole table can require over 30 GB of temporary space just for the sort files!"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.162,
+            0.175,
+            0.836,
+            0.211
+          ],
+          "content": "If the Extra column of EXPLAIN contains “Using temporary,” the query uses an implicit temporary table."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.139,
+            0.246,
+            0.401,
+            0.266
+          ],
+          "level": 2,
+          "content": "Using ENUM instead of a string type"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.273,
+            0.861,
+            0.384
+          ],
+          "content": "Sometimes you can use an ENUM column instead of conventional string types. An ENUM column can store a predefined set of distinct string values. MySQL stores them very compactly, packed into one or two bytes depending on the number of values in the list. It stores each value internally as an integer representing its position in the field definition list, and it keeps the \"lookup table\" that defines the number-to-string correspondence in the table's .frm file. Here's an example:"
+        },
+        {
+          "type": "code",
+          "bbox": [
+            0.173,
+            0.389,
+            0.711,
+            0.45
+          ],
+          "sub_type": "code",
+          "content": "```sql\nmysql> CREATE TABLE enum_test(\n    ->     e ENUM('fish', 'apple', 'dog') NOT NULL\n    -> );\nmysql> INSERT INTO enum_test(e) VALUES('fish'), ('dog'), ('apple');\n```",
+          "captions": [],
+          "footnotes": []
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.458,
+            0.859,
+            0.496
+          ],
+          "content": "The three rows actually store integers, not strings. You can see the dual nature of the values by retrieving them in a numeric context:"
+        },
+        {
+          "type": "code",
+          "bbox": [
+            0.175,
+            0.501,
+            0.458,
+            0.517
+          ],
+          "sub_type": "code",
+          "content": "```sql\nmysql> SELECT e + 0 FROM enum_test;\n```",
+          "captions": [],
+          "footnotes": []
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.177,
+            0.52,
+            0.25,
+            0.614
+          ],
+          "content": "<table><tr><td>+</td><td>-</td><td>-</td><td>-</td><td>+</td></tr><tr><td>|</td><td colspan=\"2\">e + 0</td><td>|</td><td></td></tr><tr><td>+</td><td>-</td><td>-</td><td>-</td><td>+</td></tr><tr><td>|</td><td colspan=\"2\">1</td><td>|</td><td></td></tr><tr><td>|</td><td colspan=\"2\">3</td><td>|</td><td></td></tr><tr><td>|</td><td colspan=\"2\">2</td><td>|</td><td></td></tr><tr><td>+</td><td>-</td><td>-</td><td>-</td><td>+</td></tr></table>",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_table_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.627,
+            0.859,
+            0.666
+          ],
+          "content": "This duality can be terribly confusing if you specify numbers for your ENUM constants, as in ENUM('1', '2', '3'). We suggest you don't do this."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.672,
+            0.86,
+            0.709
+          ],
+          "content": "Another surprise is that an ENUM field sorts by the internal integer values, not by the strings themselves:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.715,
+            0.514,
+            0.732
+          ],
+          "content": "mysql> SELECT e FROM enum\\_test ORDER BY e;"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.177,
+            0.734,
+            0.251,
+            0.829
+          ],
+          "content": "| +----+ |\n| --- |\n| \\| e \\| |\n| +----+ |\n| \\| fish \\| |\n| \\| apple \\| |\n| \\| dog \\| |\n| +----+ |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_table_11.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.635,
+            0.921,
+            0.81,
+            0.938
+          ],
+          "content": "Choosing Optimal Data Types"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.833,
+            0.922,
+            0.859,
+            0.936
+          ],
+          "content": "123"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 504.0,
+          "height_pt": 661.6799926757812
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

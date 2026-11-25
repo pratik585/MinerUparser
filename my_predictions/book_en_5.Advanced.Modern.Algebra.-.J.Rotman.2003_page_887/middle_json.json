@@ -1,0 +1,656 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.202,
+            0.119,
+            0.44,
+            0.134
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sec. 10.7 Cohomology of Groups"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.764,
+            0.119,
+            0.792,
+            0.132
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "871"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.2,
+            0.149,
+            0.793,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the form "
+            },
+            {
+              "type": "equation_inline",
+              "content": "frf^{-1}r^{-1}"
+            },
+            {
+              "type": "text",
+              "content": " for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f \\in F"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "r \\in R"
+            },
+            {
+              "type": "text",
+              "content": ". These results led S. Eilenberg, S. Mac Lane, Hopf, H. Freudenthal, and B. Eckmann to create cohomology of groups."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.2,
+            0.18,
+            0.794,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In what follows, we will write "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{Hom}_G"
+            },
+            {
+              "type": "text",
+              "content": " instead of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{Hom}_{\\mathbb{Z}G}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes_G"
+            },
+            {
+              "type": "text",
+              "content": " instead of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes_{\\mathbb{Z}G}"
+            },
+            {
+              "type": "text",
+              "content": ". Because of the special role of the trivial "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": "-module "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{Z}"
+            },
+            {
+              "type": "text",
+              "content": ", the augmentation"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.45,
+            0.217,
+            0.544,
+            0.231
+          ],
+          "image_path": "images/page_0_equation_4.jpg",
+          "content": "\\varepsilon \\colon \\mathbb {Z} G \\to \\mathbb {Z},"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.201,
+            0.238,
+            0.278,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "defined by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.413,
+            0.252,
+            0.58,
+            0.285
+          ],
+          "image_path": "images/page_0_equation_6.jpg",
+          "content": "\\varepsilon \\colon \\sum_ {x \\in G} m _ {x} x \\mapsto \\sum_ {x \\in G} m _ {x},"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.199,
+            0.287,
+            0.795,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "is important. Recall that we have seen, in Exercise 8.37 on page 573, that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varepsilon"
+            },
+            {
+              "type": "text",
+              "content": " is a surjective ring homomorphism, and so its kernel, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{G}"
+            },
+            {
+              "type": "text",
+              "content": ", is a two-sided ideal in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{Z}G"
+            },
+            {
+              "type": "text",
+              "content": ", called the augmentation ideal. Thus, there is an exact sequence"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.4,
+            0.338,
+            0.594,
+            0.355
+          ],
+          "image_path": "images/page_0_equation_8.jpg",
+          "content": "\\left| \\begin{array}{c} 0 \\to \\mathcal {G} \\to \\mathbb {Z} G \\xrightarrow {\\varepsilon} \\mathbb {Z} \\to 0. \\end{array} \\right."
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.2,
+            0.368,
+            0.792,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proposition 10.103. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": " be a group with augmentation ideal "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{G}"
+            },
+            {
+              "type": "text",
+              "content": ". As an abelian group, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{G}"
+            },
+            {
+              "type": "text",
+              "content": " is free abelian with basis "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G - 1 = \\{x - 1 : x \\in G, x \\neq 1\\}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.201,
+            0.403,
+            0.792,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. An element "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u = \\sum_{x} m_{x} x \\in \\mathbb{Z}G"
+            },
+            {
+              "type": "text",
+              "content": " lies in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\ker \\varepsilon = \\mathcal{G}"
+            },
+            {
+              "type": "text",
+              "content": " if and only if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sum_{x} m_{x} = 0"
+            },
+            {
+              "type": "text",
+              "content": ". Therefore, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u \\in \\mathcal{G}"
+            },
+            {
+              "type": "text",
+              "content": ", then"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.368,
+            0.437,
+            0.625,
+            0.467
+          ],
+          "image_path": "images/page_0_equation_11.jpg",
+          "content": "u = u - \\left(\\sum_ {x} m _ {x}\\right) 1 = \\sum_ {x} m _ {x} (x - 1)."
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.201,
+            0.473,
+            0.555,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thus, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{G}"
+            },
+            {
+              "type": "text",
+              "content": " is generated by the nonzero "
+            },
+            {
+              "type": "equation_inline",
+              "content": "x - 1"
+            },
+            {
+              "type": "text",
+              "content": " for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "x\\in G"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.199,
+            0.487,
+            0.794,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Suppose that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sum_{x\\neq 1}n_x(x - 1) = 0"
+            },
+            {
+              "type": "text",
+              "content": ". Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sum_{x\\neq 1}n_xx - (\\sum_{x\\neq 1}n_x)1 = 0"
+            },
+            {
+              "type": "text",
+              "content": " in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{Z}G"
+            },
+            {
+              "type": "text",
+              "content": ", which, as an abelian group, is free abelian with basis the elements of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": ". Hence, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "n_x = 0"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "x\\neq 1"
+            },
+            {
+              "type": "text",
+              "content": ". Therefore, the nonzero "
+            },
+            {
+              "type": "equation_inline",
+              "content": "x - 1"
+            },
+            {
+              "type": "text",
+              "content": " comprise a basis of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{G}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.219,
+            0.539,
+            0.505,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We begin by examining homology groups."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.2,
+            0.566,
+            0.518,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proposition 10.104. If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "A"
+            },
+            {
+              "type": "text",
+              "content": " is a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": "-module, then"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 16,
+          "bbox": [
+            0.389,
+            0.588,
+            0.605,
+            0.604
+          ],
+          "image_path": "images/page_0_equation_16.jpg",
+          "content": "H _ {0} (G, A) = \\mathbb {Z} \\otimes_ {G} A \\cong A / \\mathcal {G} A."
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.2,
+            0.629,
+            0.795,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. By definition, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "H_0(G, A) = \\mathrm{Tor}_0^{\\mathbb{Z}^G}(\\mathbb{Z}, A) = \\mathbb{Z} \\otimes_G A"
+            },
+            {
+              "type": "text",
+              "content": ". Applying the right exact functor "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\otimes_G A"
+            },
+            {
+              "type": "text",
+              "content": " to the exact sequence"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 18,
+          "bbox": [
+            0.408,
+            0.666,
+            0.588,
+            0.681
+          ],
+          "image_path": "images/page_0_equation_18.jpg",
+          "content": "0 \\to \\mathcal {G} \\to \\mathbb {Z} G \\to \\mathbb {Z} \\to 0"
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.2,
+            0.688,
+            0.667,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "gives exactness of the first row of the following commutative diagram:"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 20,
+          "bbox": [
+            0.329,
+            0.71,
+            0.668,
+            0.774
+          ],
+          "image_path": "images/page_0_equation_20.jpg",
+          "content": "\\left| \\begin{array}{c} \\mathcal {G} \\otimes_ {G} A \\longrightarrow \\mathbb {Z} G \\otimes_ {G} A \\longrightarrow \\mathbb {Z} \\otimes_ {G} A \\longrightarrow 0 \\\\ \\Bigg \\downarrow \\quad \\Bigg \\downarrow \\quad \\Bigg \\downarrow \\\\ \\mathcal {G} A \\longrightarrow A \\longrightarrow A / \\mathcal {G} A \\longrightarrow 0 \\end{array} \\right|"
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.2,
+            0.781,
+            0.794,
+            0.812
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The two solid vertical arrows are given by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u \\otimes a \\mapsto ua"
+            },
+            {
+              "type": "text",
+              "content": ". By Proposition 8.93, there is an isomorphism "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{Z} \\otimes_G A \\cong A / \\mathcal{GA}"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

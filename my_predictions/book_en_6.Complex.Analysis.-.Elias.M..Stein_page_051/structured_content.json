@@ -1,0 +1,116 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.264,
+            0.084,
+            0.723,
+            0.156
+          ],
+          "level": 1,
+          "content": "2 Cauchy's Theorem and Its Applications"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.399,
+            0.205,
+            0.759,
+            0.345
+          ],
+          "content": "The solution of a large number of problems can be reduced, in the last analysis, to the evaluation of definite integrals; thus mathematicians have been much occupied with this task... However, among many results obtained, a number were initially discovered by the aid of a type of induction based on the passage from real to imaginary. Often passage of this kind led directly to remarkable results. Nevertheless this part of the theory, as has been observed by Laplace, is subject to various difficulties..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.399,
+            0.344,
+            0.759,
+            0.427
+          ],
+          "content": "After having reflected on this subject and brought together various results mentioned above, I hope to establish the passage from the real to the imaginary based on a direct and rigorous analysis; my researches have thus led me to the method which is the object of this memoir..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.624,
+            0.427,
+            0.758,
+            0.442
+          ],
+          "content": "A.L.Cauchy,1827"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.242,
+            0.495,
+            0.789,
+            0.594
+          ],
+          "content": "In the previous chapter, we discussed several preliminary ideas in complex analysis: open sets in $\\mathbb{C}$, holomorphic functions, and integration along curves. The first remarkable result of the theory exhibits a deep connection between these notions. Loosely stated, Cauchy's theorem says that if $f$ is holomorphic in an open set $\\Omega$ and $\\gamma \\subset \\Omega$ is a closed curve whose interior is also contained in $\\Omega$ then"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.246,
+            0.602,
+            0.575,
+            0.64
+          ],
+          "content": "\\int_ {\\gamma} f (z) d z = 0.\\tag{1}",
+          "image_source": "images/page_0_equation_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.243,
+            0.65,
+            0.788,
+            0.682
+          ],
+          "content": "Many results that follow, and in particular the calculus of residues, are related in one way or another to this fact."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.242,
+            0.682,
+            0.789,
+            0.782
+          ],
+          "content": "A precise and general formulation of Cauchy's theorem requires defining unambiguously the “interior” of a curve, and this is not always an easy task. At this early stage of our study, we shall make use of the device of limiting ourselves to regions whose boundaries are curves that are “toy contours.” As the name suggests, these are closed curves whose visualization is so simple that the notion of their interior will be unam-"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

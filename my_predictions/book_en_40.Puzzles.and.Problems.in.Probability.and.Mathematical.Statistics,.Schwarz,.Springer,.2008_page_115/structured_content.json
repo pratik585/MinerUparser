@@ -1,0 +1,158 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.718,
+            0.049,
+            0.81,
+            0.064
+          ],
+          "content": "Solutions"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.845,
+            0.05,
+            0.881,
+            0.063
+          ],
+          "content": "105"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.081,
+            0.882,
+            0.136
+          ],
+          "content": "The last two expectations in this expression are known from the basic result about $\\mathsf{E}[\\mathbf{U}]$ so that the only really new part concerns the expectation of the product UV. Now, by the definition of $\\mathbf{U}$, $\\mathbf{V}$"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.296,
+            0.148,
+            0.7,
+            0.168
+          ],
+          "content": "\\mathbf {U V} = \\exp (\\mathbf {X}) \\cdot \\exp (\\mathbf {Y}) = \\exp (\\mathbf {X} + \\mathbf {Y})",
+          "image_source": "images/page_0_equation_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.182,
+            0.882,
+            0.236
+          ],
+          "content": "Let the rv $\\mathbf{S} = \\mathbf{X} + \\mathbf{Y}$. Clearly, $\\mathbf{S}$ is normally distributed, with mean $\\mu_s = \\mu_x + \\mu_y$ and variance $\\sigma_s^2 = \\sigma_x^2 + \\sigma_y^2 + 2\\varrho \\sigma_x \\sigma_y$. It then follows from the basic result about $\\mathsf{E}[\\mathbf{U}]$ that"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.362,
+            0.249,
+            0.63,
+            0.311
+          ],
+          "content": "\\begin{array}{r l} \\mathsf {E} [ \\mathbf {U V} ] & = \\mathsf {E} [ \\exp (\\mathbf {S}) ] \\\\ & = \\exp \\left(\\mu_ {s} + \\frac {1}{2} \\sigma_ {s} ^ {2}\\right) \\end{array}",
+          "image_source": "images/page_0_equation_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.323,
+            0.882,
+            0.396
+          ],
+          "content": "Putting together this result — with $\\mu_s, \\sigma_s$ expressed in terms of the original parameters as earlier — and the previously known facts about the means and variances of $\\mathbf{U}, \\mathbf{V}$, the correlation coefficient is, after slight simplification, found to be"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.274,
+            0.405,
+            0.718,
+            0.456
+          ],
+          "content": "\\mathrm{corr} (\\mathbf {U}, \\mathbf {V}) = \\frac {\\exp (\\varrho \\sigma_ {x} \\sigma_ {y}) - 1}{\\sqrt {\\left[ \\exp (\\sigma_ {x} ^ {2}) - 1 \\right] \\left[ \\exp (\\sigma_ {y} ^ {2}) - 1 \\right]}}",
+          "image_source": "images/page_0_equation_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.467,
+            0.883,
+            0.593
+          ],
+          "content": "Note that the correlation between $\\mathbf{U}$ and $\\mathbf{V}$ is completely independent of the means of $\\mathbf{X}$ and $\\mathbf{Y}$. As explained earlier, the exponentiation turns the location parameters $\\mu_x, \\mu_y$ of $\\mathbf{X}$ and $\\mathbf{Y}$ into scaling factors of $\\mathbf{U}$ and $\\mathbf{V}$. Because variations of the scaling factors generally do not change linear correlations, the result was to be expected. On the other hand, the standard deviations $\\sigma_x, \\sigma_y$ of $\\mathbf{X}$ and $\\mathbf{Y}$ turn into powers for $\\mathbf{U}$ and $\\mathbf{V}$, which generally do influence the linear correlation coefficient."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.593,
+            0.883,
+            0.649
+          ],
+          "content": "The result about the correlation of $\\mathbf{U}$ and $\\mathbf{V}$ may also be used to verify the properties we already discussed in part c. Note, in particular, that in the equal-variance case $\\sigma_x = \\sigma_y = \\sigma$ we get"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.358,
+            0.661,
+            0.635,
+            0.702
+          ],
+          "content": "\\text {corr} (\\mathbf {U}, \\mathbf {V}) = \\frac {\\exp (\\varrho \\sigma^ {2}) - 1}{\\exp (\\sigma^ {2}) - 1}",
+          "image_source": "images/page_0_equation_10.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.712,
+            0.883,
+            0.786
+          ],
+          "content": "The correlation of $\\mathbf{U}$ and $\\mathbf{V}$ is shown in Figure 3.25 as a function of the correlation $\\varrho$ of the original rvs $\\mathbf{X}$ and $\\mathbf{Y}$, for three values of $\\sigma$. For $\\varrho = +1$, the two correlations are identical, but for any other value the correlation between $\\mathbf{U}$ and $\\mathbf{V}$ is weaker than that between $\\mathbf{X}$ and $\\mathbf{Y}$."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 441.0,
+          "height_pt": 666.0
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

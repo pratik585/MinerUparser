@@ -1,0 +1,413 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 441.0,
+          "height_pt": 666.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.05,
+            0.144,
+            0.063
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "54"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.189,
+            0.049,
+            0.279,
+            0.064
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.078,
+            0.577,
+            0.099
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.11 The Optimal Level of Supply"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.134,
+            0.883,
+            0.262
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. Clearly, if he orders no milk at all, there will be no gain and no loss, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G(0) = 0"
+            },
+            {
+              "type": "text",
+              "content": ". For very small "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c"
+            },
+            {
+              "type": "text",
+              "content": ", the man will almost certainly sell his entire lot "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c"
+            },
+            {
+              "type": "text",
+              "content": ", thereby gaining "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c(s - b)"
+            },
+            {
+              "type": "text",
+              "content": ". Thus, for small "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c"
+            },
+            {
+              "type": "text",
+              "content": ", the net gain "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": " will increase linearly with slope "
+            },
+            {
+              "type": "equation_inline",
+              "content": "s - b"
+            },
+            {
+              "type": "text",
+              "content": " and thus be positive. For very large "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c"
+            },
+            {
+              "type": "text",
+              "content": ", almost surely not all stocked milk will be sold; in this situation, each additional unit stocked will impose an additional loss of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b"
+            },
+            {
+              "type": "text",
+              "content": ". Thus, for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c"
+            },
+            {
+              "type": "text",
+              "content": " large, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": " will decrease linearly with slope "
+            },
+            {
+              "type": "equation_inline",
+              "content": "-b"
+            },
+            {
+              "type": "text",
+              "content": ". Therefore, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": " must have at least one positive maximum for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c > 0"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.181,
+            0.295,
+            0.811,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.181,
+                0.295,
+                0.811,
+                0.589
+              ],
+              "image_path": "images/page_0_chart_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 5,
+              "bbox": [
+                0.113,
+                0.609,
+                0.883,
+                0.71
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Fig. 3.7. The typical relation between expected net gain, "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "G(c)"
+                },
+                {
+                  "type": "text",
+                  "content": ", and the amount of milk stocked, "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "c"
+                },
+                {
+                  "type": "text",
+                  "content": ". The example assumes that one unit of milk costs "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "b = 1"
+                },
+                {
+                  "type": "text",
+                  "content": " and is sold for "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "s = 1.50"
+                },
+                {
+                  "type": "text",
+                  "content": ". The demand is normally distributed, with mean 100 and standard deviation 20. (The normal distribution is not strictly positive, but for the values chosen it practically is.) The optimal amount the milkman should stock is then about 91 units, in which case his expected net gain is 39.1."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.738,
+            0.884,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. If he orders "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c"
+            },
+            {
+              "type": "text",
+              "content": " units and sells only some of them, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "0 \\leq d \\leq c"
+            },
+            {
+              "type": "text",
+              "content": ", then the conditional expected net gain "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G(c|\\mathbf{D} = d)"
+            },
+            {
+              "type": "text",
+              "content": " will be equal to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d(s - b) - (c - d)b"
+            },
+            {
+              "type": "text",
+              "content": " because his gain from the "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d"
+            },
+            {
+              "type": "text",
+              "content": " units sold is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d(s - b)"
+            },
+            {
+              "type": "text",
+              "content": ", and the cost of the remaining "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c - d"
+            },
+            {
+              "type": "text",
+              "content": " nonsold units is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(c - d)b"
+            },
+            {
+              "type": "text",
+              "content": ". On the other hand, if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d \\geq c"
+            },
+            {
+              "type": "text",
+              "content": " he will sell all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c"
+            },
+            {
+              "type": "text",
+              "content": " units, yielding "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G(c|\\mathbf{D} = d) = c(s - b)"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.149,
+            0.829,
+            0.54,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conditioning on the demand "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{D}"
+            },
+            {
+              "type": "text",
+              "content": " we get"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

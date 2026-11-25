@@ -1,0 +1,904 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.203,
+            0.119,
+            0.232,
+            0.132
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "556"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.119,
+            0.795,
+            0.133
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Algebras Ch. 8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.2,
+            0.149,
+            0.795,
+            0.242
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ring, and Jacobson semisimple, by Corollary 8.35(ii)]. The factor module "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^q / J^{q+1}"
+            },
+            {
+              "type": "text",
+              "content": " is an "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(R / J)"
+            },
+            {
+              "type": "text",
+              "content": "-module; hence, by Corollary 8.43, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^q / J^{q+1}"
+            },
+            {
+              "type": "text",
+              "content": " is a semisimple module, and so it can be decomposed into a direct sum of (possibly infinitely many) simple "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(R / J)"
+            },
+            {
+              "type": "text",
+              "content": "-modules. But there can be only finitely many summands, for every "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(R / J)"
+            },
+            {
+              "type": "text",
+              "content": "-submodule of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^q / J^{q+1}"
+            },
+            {
+              "type": "text",
+              "content": " is necessarily an "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R"
+            },
+            {
+              "type": "text",
+              "content": "-submodule, and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^q / J^{q+1}"
+            },
+            {
+              "type": "text",
+              "content": " has the DCC on "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R"
+            },
+            {
+              "type": "text",
+              "content": "-submodules. Hence, there are simple "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(R / J)"
+            },
+            {
+              "type": "text",
+              "content": "-modules "
+            },
+            {
+              "type": "equation_inline",
+              "content": "S_i"
+            },
+            {
+              "type": "text",
+              "content": " with"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.387,
+            0.249,
+            0.609,
+            0.266
+          ],
+          "image_path": "images/page_0_equation_3.jpg",
+          "content": "J ^ {q} / J ^ {q + 1} = S _ {1} \\oplus S _ {2} \\oplus \\dots \\oplus S _ {p}."
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.2,
+            0.275,
+            0.794,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Throwing away one simple summand at a time yields a series of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^q / J^{q+1}"
+            },
+            {
+              "type": "text",
+              "content": " whose "
+            },
+            {
+              "type": "equation_inline",
+              "content": "i"
+            },
+            {
+              "type": "text",
+              "content": "th factor module is"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.335,
+            0.306,
+            0.659,
+            0.322
+          ],
+          "image_path": "images/page_0_equation_5.jpg",
+          "content": "(S _ {i} \\oplus S _ {i + 1} \\oplus \\dots \\oplus S _ {p}) / (S _ {i + 1} \\oplus \\dots \\oplus S _ {p}) \\cong S _ {i}."
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.201,
+            0.327,
+            0.795,
+            0.388
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Now the simple "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(R / J)"
+            },
+            {
+              "type": "text",
+              "content": "-module "
+            },
+            {
+              "type": "equation_inline",
+              "content": "S_{i}"
+            },
+            {
+              "type": "text",
+              "content": " is also a simple "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R"
+            },
+            {
+              "type": "text",
+              "content": "-module, for it is an "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R"
+            },
+            {
+              "type": "text",
+              "content": "-module annihilated by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J"
+            },
+            {
+              "type": "text",
+              "content": ", so that we have constructed a composition series for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "J^{q} / J^{q + 1}"
+            },
+            {
+              "type": "text",
+              "content": " as a left "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R"
+            },
+            {
+              "type": "text",
+              "content": "-module. Finally, refine the original series for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R"
+            },
+            {
+              "type": "text",
+              "content": " in this way, for every "
+            },
+            {
+              "type": "equation_inline",
+              "content": "q"
+            },
+            {
+              "type": "text",
+              "content": ", to obtain a composition series for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "R"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.221,
+            0.393,
+            0.546,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Of course, the converse of Theorem 8.46 is false."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.221,
+            0.409,
+            0.429,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The next result is fundamental."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.201,
+            0.438,
+            0.794,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theorem 8.47 (Maschke's Theorem). If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "G"
+            },
+            {
+              "type": "text",
+              "content": " is a finite group and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": " is a field whose characteristic does not divide "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|G|"
+            },
+            {
+              "type": "text",
+              "content": ", then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": " is a left semisimple ring."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.201,
+            0.488,
+            0.664,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Remark. The hypothesis always holds if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": " has characteristic 0."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.199,
+            0.517,
+            0.795,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. By Proposition 8.42, it suffices to prove that every left ideal "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I"
+            },
+            {
+              "type": "text",
+              "content": " of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": " is a direct summand. Since "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": " is a field, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": " is a vector space over "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I"
+            },
+            {
+              "type": "text",
+              "content": " is a subspace. By Corollary 6.49, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I"
+            },
+            {
+              "type": "text",
+              "content": " is a (vector space) direct summand: There is a subspace "
+            },
+            {
+              "type": "equation_inline",
+              "content": "V"
+            },
+            {
+              "type": "text",
+              "content": " (which may not be a left ideal in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": ") with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG = I \\oplus V"
+            },
+            {
+              "type": "text",
+              "content": ". There is a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": "-linear transformation "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d: kG \\to I"
+            },
+            {
+              "type": "text",
+              "content": " with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d(b) = b"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b \\in I"
+            },
+            {
+              "type": "text",
+              "content": " and with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\ker d = V"
+            },
+            {
+              "type": "text",
+              "content": " [each "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u \\in kG"
+            },
+            {
+              "type": "text",
+              "content": " has a unique expression of the form "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u = b + v"
+            },
+            {
+              "type": "text",
+              "content": ", where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b \\in I"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "v \\in V"
+            },
+            {
+              "type": "text",
+              "content": ", and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d(u) = b"
+            },
+            {
+              "type": "text",
+              "content": "]. Were "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d"
+            },
+            {
+              "type": "text",
+              "content": " a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": "-map, not merely a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": "-map, then we would be done, by the criterion of Corollary 7.17: "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I"
+            },
+            {
+              "type": "text",
+              "content": " is a summand of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": " if and only if it is a retract; that is, there is a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": "-map "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D: kG \\to I"
+            },
+            {
+              "type": "text",
+              "content": " with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D(u) = u"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u \\in I"
+            },
+            {
+              "type": "text",
+              "content": ". We now force "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d"
+            },
+            {
+              "type": "text",
+              "content": " to be a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "kG"
+            },
+            {
+              "type": "text",
+              "content": "-map by an “averaging” process."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.22,
+            0.653,
+            0.392,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D:kG\\to kG"
+            },
+            {
+              "type": "text",
+              "content": " by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 13,
+          "bbox": [
+            0.406,
+            0.676,
+            0.59,
+            0.713
+          ],
+          "image_path": "images/page_0_equation_13.jpg",
+          "content": "D (u) = \\frac {1}{| G |} \\sum_ {x \\in G} x d (x ^ {- 1} u)"
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.2,
+            0.72,
+            0.794,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u \\in kG"
+            },
+            {
+              "type": "text",
+              "content": ". Note that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "|G| \\neq 0"
+            },
+            {
+              "type": "text",
+              "content": " in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": ", by the hypothesis on the characteristic of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": ", and so it is invertible. It is obvious that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D"
+            },
+            {
+              "type": "text",
+              "content": " is a "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k"
+            },
+            {
+              "type": "text",
+              "content": "-map."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.202,
+            0.751,
+            0.295,
+            0.765
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(i) "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\operatorname{im} D \\subseteq I"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.201,
+            0.765,
+            0.794,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If "
+            },
+            {
+              "type": "equation_inline",
+              "content": "u \\in kG"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "x \\in G"
+            },
+            {
+              "type": "text",
+              "content": ", then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "d(x^{-1}u) \\in I"
+            },
+            {
+              "type": "text",
+              "content": " (because "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\operatorname{im} d \\subseteq I"
+            },
+            {
+              "type": "text",
+              "content": "), and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "xd(x^{-1}u) \\in I"
+            },
+            {
+              "type": "text",
+              "content": " because "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I"
+            },
+            {
+              "type": "text",
+              "content": " is a left ideal. Therefore, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D(u) \\in I"
+            },
+            {
+              "type": "text",
+              "content": ", for each term in the defining sum of "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D(u)"
+            },
+            {
+              "type": "text",
+              "content": " lies in "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I"
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
