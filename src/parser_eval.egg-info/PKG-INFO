@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: parser-eval
+Version: 0.1.0
+Summary: End-to-end evaluation engine benchmarking PDF parsers against OmniDocBench.
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: pyyaml
+Requires-Dist: pylatexenc
+Requires-Dist: beautifulsoup4
+Requires-Dist: rapidfuzz
+Requires-Dist: apted
+Dynamic: license-file

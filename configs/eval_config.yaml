@@ -1,0 +1,23 @@
+# End-to-End Document Parser Evaluation Configuration
+parser_name: "mineru"
+
+paths:
+  ground_truth_file: "OmniDocBench_demo.json"
+  predictions_dir: "middle_json_of_all_demo_dataset_files"
+  artifacts_dir: "artifacts"
+
+alignment:
+  standard_iou_thresh: 0.50
+  tiny_iou_thresh: 0.30
+  tiny_area_cutoff: 0.002
+  tight_iop_thresh: 0.85
+  iop_merge_thresh: 0.70
+  iog_merge_thresh: 0.70
+  min_merged_iou: 0.50
+  category_tie_bonus: 0.05
+
+evaluation:
+  mode: "end_to_end_penalty_adjusted"
+  bad_page_txt_ed_thresh: 0.12
+  bad_page_ro_ed_thresh: 0.10
+  bad_page_top_k_blocks: 4

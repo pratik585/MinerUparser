@@ -20,7 +20,7 @@ yanbaopptmerge_SE05.pdf_7                                        | 0.0261 |    N
 yanbaopptmerge_yanbaoPPT_145                                     | 0.0089 |    N/A |     N/A |    N/A | 0.0000 | 1.0000
 
 ================================================================================
-          CORPUS-WIDE EVALUATION SUMMARY (END-TO-END PENALTY-ADJUSTED)          
+   CORPUS-WIDE EVALUATION SUMMARY [MINERU] (END-TO-END PENALTY)   
 ================================================================================
 Text Edit Dist (Block Avg) ↓   : 0.1797  (Sim ↑: 82.03%)
 Text Edit Dist (Char-Wtd)  ↓   : 0.2296  (Sim ↑: 77.04%)

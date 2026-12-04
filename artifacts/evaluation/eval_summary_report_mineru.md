@@ -1,4 +1,4 @@
-# OmniDocBench Evaluation Report (End-to-End Penalty-Adjusted)
+# OmniDocBench Evaluation Report — `mineru` (End-to-End Penalty-Adjusted)
 
 ## Corpus-Wide Summary
 

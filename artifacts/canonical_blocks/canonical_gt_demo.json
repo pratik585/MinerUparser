@@ -1,16 +1,88 @@
 {
-  "yanbaopptmerge_SE05.pdf_7": [
+  "docstructbench_dianzishu_zhongwenzaixian-o.O-60599898.pdf_30": [
     {
-      "block_id": "2",
-      "category": "title",
+      "block_id": "5",
+      "category": "text_block",
       "bbox": [
-        0.038295119121433054,
-        0.16045436012729328,
-        0.3159383260755362,
-        0.1955933502704746
+        0.060104,
+        0.114758,
+        0.42841100000000004,
+        0.366847
       ],
       "reading_order": 1,
-      "text": "- Human Factors",
+      "text": "与通常一般意义上理解的文学创作或文学作品的“文学”字面一样，所以，弄得 “比较文学”成为一个“有缺陷的词”。 $ ^{1} $因此，为了减少像比较文学那样的歧义，我们在学科的命名上使用“美术学”，而不使用“美术”这个名称来框定这个跨越中西双方的美术研究的工作，是为了使“中西比较美术学”中的“美术学”不让人往“美术作品”或“美术创作”方面认识。不仅如此，仅从名称上看，“美术学”是一个学科名称（1990年国务院学位委员会专业目录调整会议决定，将“美术历史与理论”专业正式改名为“美术学”，成为一级艺术学下属的二级学科），与 “美术”（Fine Art）这个词是有区别的。从学理上说，“比较美术学”中的“美术学”既是学科名称又是指美术研究，而作为“美术”不一定是美术研究，也不是一个正式的学科名称。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "7",
+      "category": "text_block",
+      "bbox": [
+        0.058857,
+        0.369464,
+        0.429657,
+        0.723609
+      ],
+      "reading_order": 2,
+      "text": "“美术”是个很宽泛的词。因其宽泛，就有各种理解。但一般情况下通常指美术作品和美术创作。正是这一问题，我们把中西比较美术学作为一个学科使用时，用“比较美术学”而不使用“比较美术”，避免引起学理上的混乱不清。所以如果用“比较美术”，就会引起很多误读，使用“比较美术学”，不但避免了像 “比较文学”那样成为一个“有缺陷的词”，也杜绝了在学理上的误读。当然，目前还有一些人把“比较美术学”误认为是“美术比较”，这就犯了文学界中有些人把“比较文学”当作“文学比较”一样的错误。如此一来，就会造成乱比附、比高低等随意性的、没有学理的、没有可比性的比较研究。法国著名比较文学学者巴柔有一段话对我们很有启发，当有人问他什么是比较文学时，他无不幽默地说：“我们什么也不比较，幸亏我们什么也不比较。” $ ^{2} $这就是说，比较文学不是方法，因而不是文学比较。同样，我们提出“比较美术学”也不是“美术比较”。因此，作为一项跨视域美术研究的学科而使用的名称，我们认为使用“比较美术学”比使用 “比较美术”显然更为科学更为规范，也避免造成把“比较美术学”当做“美术比较”的严重误读。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "6",
+      "category": "text_block",
+      "bbox": [
+        0.06135,
+        0.727099,
+        0.4290340000000001,
+        0.873642
+      ],
+      "reading_order": 3,
+      "text": "我们使用“比较美术学”的概念，是从它的研究对象、范围等学科性质特征和学理关系出发的。“美术”这个词来自于英文“Fine Art”，意思是“美的艺术”。通常情况下指的就是艺术家创作的美术作品，而不是指美术研究。而“美术学”作为一个学科，它包含了美术（Fine Art）在内的美术理论研究，即是对有关美术创作、美术活动、美术事项、美术史以及美术理论等的研究工作。当然，“美术”如果作为一个门类来认识，与“美术作品”是有区别的。但是，字面上的重叠",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "2",
+      "category": "text_block",
+      "bbox": [
+        0.571745,
+        0.117375,
+        0.941298,
+        0.446225
+      ],
+      "reading_order": 4,
+      "text": "很容易引起误读，如同“比较文学”中的“文学”一样。这也是我们不使用“比较美术”的原因之一。美术的产生不是孤立的，它必然和其他的学科文化发生这样或那样的联系，尤其是与神话、传说、文学、历史、哲学、宗教以及民间习俗等有紧密的联系，譬如，古希腊罗马的美术中的雕刻、绘画与神话的联系，中国汉代美术中的画像砖、帛画等与信仰、民俗等的联系，欧洲中世纪美术与宗教的联系，文艺复兴美术与科学和人文精神的联系，中国石窟美术与佛教的联系，以及不论中国还是西方现代美术、后现代美术（或艺术）与现代、后现代哲学思潮、美学的联系等等。因此，比较美术学有责任将美术与其他学科和文化的关系进行跨学科研究。不仅如此，更主要的是比较美术学是一项跨国别或民族、跨文化视域的研究工作。在复杂的世界艺术语境中，比较美术学的研究主体站在自身的文化立场，通视“他者”美术文化，作互为主体的互释研究。这种互释性的研究，也是比较美术学的主要任务，尤其是在当今的后现代话语的语境下，互释研究对他者的美术的认识和解读更为重要。因此，“比较美术学”的概念是科学的、规范的，是符合学理的。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": "trunc_6",
+      "ignore": false
+    },
+    {
+      "block_id": "1",
+      "category": "title",
+      "bbox": [
+        0.5944026067260169,
+        0.499769812107026,
+        0.7501070547834012,
+        0.5172349806897979
+      ],
+      "reading_order": 5,
+      "text": "二、 “比较美术学” 的中西视域",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -22,13 +94,213 @@
       "block_id": "4",
       "category": "text_block",
       "bbox": [
-        0.09203354112967135,
-        0.24506741683033517,
-        0.8580764757695656,
-        0.34515612991813205
+        0.572864,
+        0.54868,
+        0.940097,
+        0.8710455730319803
+      ],
+      "reading_order": 6,
+      "text": "我们在“比较美术学”前加上定语“中西”，表明了跨越视域的范围，即中国与西方诸国家或民族的视域关系。上世纪30年代向达的《明清之际中国美术所受西洋之影响》这项研究工作，就是一项跨越中国与西方国家的视域关系的比较美术的研究工作。而常任侠的《日本画和中国画的历史联系》（1960）属于跨越中国与日本视域关系的美术学研究工作，因此不属于中西视域的比较美术学的研究范畴。 “中西比较美术学”的名称构成了跨越中国与西方诸国或民族的美术研究的性质和特征。名称上用“中西比较美术学”，就是为了使这门学科的研究者更加明晰自身的研究范围，使研究者意识到“中西比较美术学”中的“中西”就是关于中国和西方国家美术间的“关系”的研究，即意识到中西比较美术学是要求在跨越中西视域的条件下完成的一项研究工作。换言之，这项跨中西视域的比较研究工作就是要求在跨越中西不同的国家、民族，跨越中西不同的文化，跨越中西不同材料与技法意义上承担的研究工作。我们必须理解为，中西比较美术学是中国至少与西方任何一个国家或民族美术之间跨视域“关系”的研究。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "0",
+      "category": "text_block",
+      "bbox": [
+        0.593986,
+        0.8808174278313935,
+        0.9388257866760702,
+        0.8977328756250208
+      ],
+      "reading_order": 7,
+      "text": "中国与西方国家或民族的美术交往关系，超越了中国与其他非西方国家或民",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "9",
+      "category": "page_footnote",
+      "bbox": [
+        0.06130000000000008,
+        0.8823751883001654,
+        0.4178010000000001,
+        0.913778
+      ],
+      "reading_order": -1,
+      "text": "$1$ [法]布吕奈尔、比叔瓦、卢梭.什么是比较文学[M.葛雷、张连奎译，北京：北京大学出版社，1989：15. $2$转引杨乃桥主编.比较文学概论[M].北京：北京大学出版社，2002：111.",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "8",
+      "category": "footer",
+      "bbox": [
+        0.8322010694577566,
+        0.9278355108551148,
+        0.9341242694025809,
+        0.9459826539014594
+      ],
+      "reading_order": -1,
+      "text": "第二章  中西比较美术学本体论",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "3",
+      "category": "footer",
+      "bbox": [
+        0.06328189033204988,
+        0.929951972335247,
+        0.1783852842620828,
+        0.9462286291122539
+      ],
+      "reading_order": -1,
+      "text": "中西比较美术学 ZHONGXIBIJIAOMEISHUXUE",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "10",
+      "category": "page_number",
+      "bbox": [
+        0.04192763900018693,
+        0.9307876180636246,
+        0.05557280308950543,
+        0.9473401468935586
+      ],
+      "reading_order": -1,
+      "text": "44",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "11",
+      "category": "page_number",
+      "bbox": [
+        0.9445100988135108,
+        0.9321601077982624,
+        0.9567314865967481,
+        0.946199312362373
+      ],
+      "reading_order": -1,
+      "text": "45",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    }
+  ],
+  "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185": [
+    {
+      "block_id": "10",
+      "category": "text_block",
+      "bbox": [
+        0.13642,
+        0.12200899999999999,
+        0.8753539999999999,
+        0.191218
+      ],
+      "reading_order": 1,
+      "text": "54.3% ；长度在 1000m及以上的侵蚀沟道数量14.70万条，占总数的 22.0% ,面积8.56万 $ km^{2} $ ，占总面积的 45.7% 。西北黄土高原区侵蚀沟道数量、长度与面积见表6-3-2。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "0",
+      "category": "table_caption",
+      "bbox": [
+        0.174966,
+        0.197133,
+        0.6867249999999999,
+        0.21902
       ],
       "reading_order": 2,
-      "text": "- the process molds to the needs of the people and team, not the other way around",
+      "text": "表 6-3-2西北黄土高原区侵蚀沟道数量、长度与面积",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "6",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "6",
+      "category": "table",
+      "bbox": [
+        0.13398191208820587,
+        0.22431638667490603,
+        0.8751856742251757,
+        0.3704672630924685
+      ],
+      "reading_order": 3,
+      "text": null,
+      "latex": "\\begin{tabular}{|l|l|l|l|l|l|l|l|l|l|} \\hline\n\\multicolumn{1}{|c|}{\\multirow{2}{*}{侵蚀沟道级别^{\\textcircled{1}}}} & \\multicolumn{3}{c|}{沟道数量/万条} & \\multicolumn{3}{c|}{沟道长度/万km} & \\multicolumn{3}{c|}{沟道面积/万km^{2}} \\\\ \\cline{2-10} \n & 丘陵沟壑区 & 高原沟壑区 & 合计 & 丘陵沟壑区 & 高原沟壑区 & 合计 & 丘陵沟壑区 & 高原沟壑区 & 合计 \\\\ \\hline\n合计 & 55.64 & 11.03 & 66.67 & 47.1 & 9.23 & 56.33 & 15.67 & 3.05 & 18.72 \\\\ \\hline\n500（含）～1000m & 43.31 & 8.66 & 51.97 & 29.76 & 5.97 & 35.73 & 8.43 & 1.73 & 10.16 \\\\ \\hline\n1000m及以上 & 12.33 & 2.37 & 14.70 & 17.34 & 3.26 & 20.6 & 7.24 & 1.32 & 8.56 \\\\ \\hline\n\\end{tabular}",
+      "html": "<table>\n<thead>\n<tr>\n <th rowspan=\"2\">侵蚀沟道级别<sup>①</sup></th>\n <th colspan=\"3\">沟道数量/万条</th>\n <th colspan=\"3\">沟道长度/万km</th>\n <th colspan=\"3\">沟道面积/万km<sup>2</sup></th>\n</tr>\n<tr>\n <th>丘陵沟壑区</th>\n <th>高原沟壑区</th>\n <th>合计</th>\n <th>丘陵沟壑区</th>\n <th>高原沟壑区</th>\n <th>合计</th>\n <th>丘陵沟壑区</th>\n <th>高原沟壑区</th>\n <th>合计</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>合计</td>\n <td>55.64</td>\n <td>11.03</td>\n <td>66.67</td>\n <td>47.1</td>\n <td>9.23</td>\n <td>56.33</td>\n <td>15.67</td>\n <td>3.05</td>\n <td>18.72</td>\n</tr>\n<tr>\n <td>500（含）～1000m</td>\n <td>43.31</td>\n <td>8.66</td>\n <td>51.97</td>\n <td>29.76</td>\n <td>5.97</td>\n <td>35.73</td>\n <td>8.43</td>\n <td>1.73</td>\n <td>10.16</td>\n</tr>\n<tr>\n <td>1000m及以上</td>\n <td>12.33</td>\n <td>2.37</td>\n <td>14.70</td>\n <td>17.34</td>\n <td>3.26</td>\n <td>20.60</td>\n <td>7.24</td>\n <td>1.32</td>\n <td>8.56</td>\n</tr>\n</tbody>\n</table>",
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "2",
+      "category": "table_footnote",
+      "bbox": [
+        0.153107,
+        0.373151,
+        0.4573070000000001,
+        0.389766
+      ],
+      "reading_order": 4,
+      "text": "$ \\textcircled{1} $侵蚀沟道级别用侵蚀沟道的长度表示。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "6",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "3",
+      "category": "text_block",
+      "bbox": [
+        0.134538,
+        0.39866,
+        0.876014,
+        0.560144
+      ],
+      "reading_order": 5,
+      "text": "在西北黄土高原区中，甘肃省侵蚀沟道数量最多，占区域侵蚀沟道总数量的 40.3% ；其次为陕西省，占 21.1% ：侵蚀沟道数量最少的为宁夏回族自治区，占 2.51% 。侵蚀沟道面积与数量基本一致，甘肃省和陕西省面积较大，占区域侵蚀沟道总面积的比例分别达到 28.9%和 23.9% ：宁夏回族自治区、河南省及内蒙古自治区侵蚀沟道面积较小，分别占 5.3%、6.2%、7.5% 。西北黄土高原区各省（自治区）侵蚀沟道数量与面积见附表A32，各省（自治区）侵蚀沟道面积占全区沟道面积比例见图 6-3-1。",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -38,15 +310,51 @@
     },
     {
       "block_id": "1",
+      "category": "figure",
+      "bbox": [
+        0.156975,
+        0.570522,
+        0.463158,
+        0.768384
+      ],
+      "reading_order": 6,
+      "text": null,
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "4",
+      "category": "figure_caption",
+      "bbox": [
+        0.189717,
+        0.77349,
+        0.43307000000000007,
+        0.832849
+      ],
+      "reading_order": 7,
+      "text": "图 6-3-1西北黄土高原区各省（自治区）侵蚀沟道面积占全区沟道面积比例",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "1",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "7",
       "category": "text_block",
       "bbox": [
-        0.0922741466101696,
-        0.35889294433593766,
-        0.8703284483468037,
-        0.45453318448889596
+        0.48082900000000006,
+        0.562877,
+        0.87514,
+        0.70085
       ],
-      "reading_order": 3,
-      "text": "- key traits must exist among the people on an agile team and the team itself:",
+      "reading_order": 8,
+      "text": "按西北黄土高原区侵蚀类型统计，高原沟壑区侵蚀沟道共11.03万条，沟道面积3.05万 $ km^{2} $ ；丘陵沟壑区侵蚀沟道共 55.64万条，沟道面积15.67万 $ km^{2} $ 。高原沟壑区侵蚀沟道数量占侵蚀沟道总数的 16.5% ，丘陵沟壑区占 83.5%。",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -58,13 +366,13 @@
       "block_id": "5",
       "category": "text_block",
       "bbox": [
-        0.13174807197943447,
-        0.4696505195815927,
-        0.5414524421593832,
-        0.8681845540643757
+        0.477897,
+        0.70455,
+        0.875873,
+        0.841994
       ],
-      "reading_order": 4,
-      "text": "\\t - Competence.\n\\t - Common focus.\n\\t - Collaboration.\n\\t - Decision-making ability.\n\\t - Fuzzy problem-solving ability.\n\\t - Mutual trust and respect.\n\\t - Self-organization.",
+      "reading_order": 9,
+      "text": "高原沟壑区侵蚀沟道主要分布于甘肃省东部、陕西省延安南部和渭河以北、山西省南部等地区，平均沟道纵比为 20.42% ，沟道沟壑密度1.25km/ $ km^{2} $ 。丘陵沟壑区依据地形地貌差异分为5个副区。其中，第一、第二副区主要分布于陕",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -73,34 +381,52 @@
       "ignore": false
     },
     {
-      "block_id": "0",
-      "category": "ignore",
+      "block_id": "9",
+      "category": "text_block",
       "bbox": [
-        0.007255857113125582,
-        0.010850409325761803,
-        0.08153907763647752,
-        0.1107121529809605
+        0.136356,
+        0.846223,
+        0.875873,
+        0.914945
+      ],
+      "reading_order": 10,
+      "text": "西省北部、山西省西北部和内蒙古自治区南部，平均沟道纵比分别为 19.93%、14.06% ，沟壑密度分别为3.4～7.6km/ $ km^{2} $ 、3.0~ 5.0km/ $ km^{2} $ ；第三、第四副区主要分布于青海省东部、甘肃省中部、河南省西部，平均沟道纵",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": "trunc_5",
+      "ignore": false
+    },
+    {
+      "block_id": "11",
+      "category": "header",
+      "bbox": [
+        0.139198,
+        0.087421,
+        0.3865140000000001,
+        0.106819
       ],
       "reading_order": -1,
-      "text": null,
+      "text": "第六章    水土流失与治理情况",
       "latex": null,
       "html": null,
       "image_path": null,
       "parent_block_id": null,
       "truncated_group_id": null,
-      "ignore": true
+      "ignore": false
     },
     {
-      "block_id": "3",
+      "block_id": "8",
       "category": "page_number",
       "bbox": [
-        0.9293614865471006,
-        0.9231815924787167,
-        0.9398022022987601,
-        0.9446233618770478
+        0.159283,
+        0.927012,
+        0.19474399999999997,
+        0.941627
       ],
       "reading_order": -1,
-      "text": "8",
+      "text": "174",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -109,18 +435,272 @@
       "ignore": false
     }
   ],
-  "yanbaopptmerge_yanbaoPPT_145": [
+  "docstructbench_dianzishu_zhongwenzaixian-o.O-61522235.pdf_170": [
     {
-      "block_id": "2",
-      "category": "title",
+      "block_id": "0",
+      "category": "figure",
       "bbox": [
-        0.37927467045784363,
-        0.197414530113726,
-        0.6219678231863669,
-        0.25072541414358784
+        0.15498483926047157,
+        0.10863500000000012,
+        0.49616119749056664,
+        0.2866190698306876
       ],
       "reading_order": 1,
-      "text": "暖风熏得游人醉",
+      "text": null,
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "9",
+      "category": "figure_caption",
+      "bbox": [
+        0.28391786253221946,
+        0.2903584381051198,
+        0.37166120428489363,
+        0.3007859077047129
+      ],
+      "reading_order": 2,
+      "text": "(a）初始状态",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "0",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "8",
+      "category": "figure",
+      "bbox": [
+        0.505637720209488,
+        0.10940407271691281,
+        0.8453536172709093,
+        0.2856784413705866
+      ],
+      "reading_order": 3,
+      "text": null,
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "0",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "10",
+      "category": "figure_caption",
+      "bbox": [
+        0.617724624435471,
+        0.2898753463176801,
+        0.7062022200940253,
+        0.3013201300245506
+      ],
+      "reading_order": 4,
+      "text": "（b）最终状态",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "0",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "4",
+      "category": "figure_caption",
+      "bbox": [
+        0.40711899999999995,
+        0.3216840697735364,
+        0.5944013240046597,
+        0.334283
+      ],
+      "reading_order": 5,
+      "text": "图 3    水松生长情况对比",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "0",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "5",
+      "category": "title",
+      "bbox": [
+        0.10543899999999995,
+        0.35986346180225476,
+        0.41959923031024277,
+        0.37471244849812113
+      ],
+      "reading_order": 6,
+      "text": "3.3.2  美人蕉植株高度和开花情况",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "2",
+      "category": "text_block",
+      "bbox": [
+        0.10197199999999995,
+        0.3798920000000001,
+        0.8994912857762918,
+        0.5244835553632026
+      ],
+      "reading_order": 7,
+      "text": "美人焦植株高度及开花数见表7。实验发现美人焦最终高度不施肥组 <施苗木种植基质组 <施花木专用基质组，3组重复平均分别为 90.7～119.3 cm 、 118.7～150.3 cm， 112.7~163 cm ，可见苗木种植基质与花木专用基质的肥力较为显著，能明显促进美人蕉的生长。但从整体性来说，使用苗木种植基质组的美人蕉长势更为均匀，高度范围相差最小。这可能是由于施用的基质肥力越高，植株间的竞争越强，长势越好的植株越容易吸收土壤中的基质，使其生长更为旺盛，从而拉开植株间的差距。美人蕉开花数比较如图4所示，生长情况对比如图5所示。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "6",
+      "category": "table_caption",
+      "bbox": [
+        0.14067800000000003,
+        0.5378556084266601,
+        0.5968968106751344,
+        0.55009
+      ],
+      "reading_order": 8,
+      "text": "表 7美人蕉植株高度及开花数",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "7",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "7",
+      "category": "table",
+      "bbox": [
+        0.10184927199186379,
+        0.5555362941040173,
+        0.8992049413550299,
+        0.7957389999999999
+      ],
+      "reading_order": 9,
+      "text": null,
+      "latex": "\\begin{tabular}{|l|l|l|l|l|} \\hline\n\\multicolumn{2}{|c|}{\\multirow{2}{*}{参数}} & \\multicolumn{3}{c|}{美人蕉} \\\\\n\\cline{3-5}\n\\multicolumn{2}{|c|}{} & 不施肥 & 施苗木种植基质 & 施花木专用基质 \\\\ \\hline\n\\multirow{4}{*}{高度/cm} & 第一组 & 105$\\sim$126 & 120$\\sim$146 & 112$\\sim$160 \\\\\n\\cline{2-5}\n & 第二组 & 62$\\sim$101 & 112$\\sim$150 & 116$\\sim$167 \\\\\n\\cline{2-5}\n & 第三组 & 105$\\sim$131 & 124$\\sim$155 & 110$\\sim$162 \\\\\n\\cline{2-5}\n & 平均 & 90.7$\\sim$119.3 & 118.7$\\sim$150.3 & 112.7$\\sim$163 \\\\ \\hline\n\\multirow{4}{*}{开花数/（朵/株)} & 第一组 & 19 & 20 & 23 \\\\\n\\cline{2-5}\n & 第二组 & 19 & 23 & 26 \\\\\n\\cline{2-5}\n & 第三组 & 17 & 23 & 27 \\\\\n\\cline{2-5}\n & 平均 & 18 & 22 & 25 \\\\ \\hline\n\\end{tabular}",
+      "html": "<table>\n<thead>\n<tr>\n <th colspan=\"2\" rowspan=\"2\"></th>\n <th colspan=\"3\">美人蕉</th>\n</tr>\n<tr>\n <th>不施肥</th>\n <th>施苗木种植基质</th>\n <th>施花木专用基质</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td rowspan=\"4\">高度/cm</td>\n <td>第一组</td>\n <td>105~126</td>\n <td>120~146</td>\n <td>112～160</td>\n</tr>\n<tr>\n <td>第二组</td>\n <td>62~101</td>\n <td>112~150</td>\n <td>116~167</td>\n</tr>\n<tr>\n <td>第三组</td>\n <td>105~131</td>\n <td>124~155</td>\n <td>110~162</td>\n</tr>\n<tr>\n <td>平均</td>\n <td>90.7~119.3</td>\n <td>118.7~150.3</td>\n <td>112.7~163</td>\n</tr>\n<tr>\n <td rowspan=\"4\">开花数/（朵/株)</td>\n <td>第一组</td>\n <td>19</td>\n <td>20</td>\n <td>23 </td>\n</tr>\n<tr>\n <td>第二组</td>\n <td>19</td>\n <td>23</td>\n <td>26</td>\n</tr>\n<tr>\n <td>第三组</td>\n <td>17</td>\n <td>23</td>\n <td>27</td>\n</tr>\n<tr>\n <td>平均</td>\n <td>18</td>\n <td>22</td>\n <td>25</td>\n</tr>\n</tbody>\n</table>",
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "1",
+      "category": "text_block",
+      "bbox": [
+        0.10221186129534991,
+        0.8052676065157771,
+        0.8992163467616254,
+        0.8845329999999999
+      ],
+      "reading_order": 10,
+      "text": "经测量发现美人蕉最终开花数不施肥组 <施苗木种植基质组 <施花木专用基质组，3组重复平均分别为18朵/株、22朵/株、25朵/株，可见苗木种植基质与花木专用基质都能提高美人蕉的开花数，尤其是施用花术专用基质，能使美人蕉充分展示作为园林植物的花卉观赏价值。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "3",
+      "category": "page_number",
+      "bbox": [
+        0.8401830929314854,
+        0.8992076887880426,
+        0.8708538612604636,
+        0.9096889160942032
+      ],
+      "reading_order": -1,
+      "text": "163",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    }
+  ],
+  "docstructbench_dianzishu_zhongwenzaixian-o.O-61569294.pdf_128": [
+    {
+      "block_id": "1",
+      "category": "title",
+      "bbox": [
+        0.7363123979266696,
+        0.02631499999999996,
+        0.8638859999999998,
+        0.052162999999999946
+      ],
+      "reading_order": 1,
+      "text": "傩与社火",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "4",
+      "category": "text_block",
+      "bbox": [
+        0.539738,
+        0.098814,
+        0.933346,
+        0.2974
+      ],
+      "reading_order": 2,
+      "text": "场子设在村边低洼处一块地里，四面土坡都是看台。几张桌子一字排开当主席台，手动探照灯（一位老乡专门负责的一只大灯）一打，高音喇叭响起来：“喂，老乡们，咱村的老虎火开始啦，没吃完饭的快点，抓紧点啦！”一阵催促，一番叮咛，乡音乡味乡亲，土得掉渣，香得可心。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "3",
+      "category": "text_block",
+      "bbox": [
+        0.537066,
+        0.306856,
+        0.9324549999999999,
+        0.715374
+      ],
+      "reading_order": 3,
+      "text": "终于开始了，一阵激情四射的起火当头，欢声雷动。高音喇叭里主持人老乡不紧不慢地介绍，场子里壮汉们步调一致地装火，点火，放！一拨又一拨冲天而起的烟火，变换着色彩、姿态和声响，沸腾了宁静的夜空。从没见过这样的烟火阵势，真真五花八门，匪夷所思。各种火仿佛长着眼晴长着腿，机灵诡谲，一 会儿这样弯曲，一会儿那样缠绕，一会儿一条横线，一会儿遍地开花。你听听名字吧，什么张飞蹬鼓，火烧战船，金盏玉台盘，拖白莲，星星草，伞火，老虎火，葡萄火，锅子火，老杆火，七节火，起火，平火，喷花，宫花······据说光锅子火火谱上就有90多种。最感人是伞火，最壮观是老虎火，最气势磅礴是老杆火。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "5",
+      "category": "figure",
+      "bbox": [
+        0.1161832014389599,
+        0.4977168441553094,
+        0.4902309496402601,
+        0.6779435779223455
+      ],
+      "reading_order": 4,
+      "text": null,
       "latex": null,
       "html": null,
       "image_path": null,
@@ -130,33 +710,33 @@
     },
     {
       "block_id": "0",
-      "category": "text_block",
+      "category": "figure_footnote",
       "bbox": [
-        0.11119557968960905,
-        0.32133383847107494,
-        0.8833734908956643,
-        0.8962617923615642
+        0.11496099999999998,
+        0.681331,
+        0.480964,
+        0.716635
       ],
-      "reading_order": 2,
-      "text": "”游人”  指那些忘了国难，苟且偷安，寻欢作乐的南宋统治阶级。诗人面对这不停的歌舞，看着这些“游人们”陶醉其中，不由得表现出自己的感慨之情。其中， '暖风“一语双关，在诗歌中，既指自然界的春风，又指社会上淫靡之风。在诗人看在，正是这股“暖风”把“游人”的头脑吹得如醉如迷，忘记了自己的国家正处于危难之中。",
+      "reading_order": 5,
+      "text": "这个绑着火种的木架子，四面都有谜语，这一笔娟秀的行书，不知是出自谁人之手。",
       "latex": null,
       "html": null,
       "image_path": null,
-      "parent_block_id": null,
+      "parent_block_id": "5",
       "truncated_group_id": null,
       "ignore": false
     },
     {
-      "block_id": "1",
-      "category": "header",
+      "block_id": "2",
+      "category": "page_number",
       "bbox": [
-        0.041146487222291105,
-        0.06185957968689369,
-        0.18164528559528365,
-        0.12110389007911809
+        0.8621049999999999,
+        0.963763,
+        0.933346,
+        0.980785
       ],
       "reading_order": -1,
-      "text": "深入赏析",
+      "text": "一 一 五",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1195,90 +1775,18 @@
       "ignore": false
     }
   ],
-  "docstructbench_dianzishu_zhongwenzaixian-o.O-60599898.pdf_30": [
-    {
-      "block_id": "5",
-      "category": "text_block",
-      "bbox": [
-        0.060104,
-        0.114758,
-        0.42841100000000004,
-        0.366847
-      ],
-      "reading_order": 1,
-      "text": "与通常一般意义上理解的文学创作或文学作品的“文学”字面一样，所以，弄得 “比较文学”成为一个“有缺陷的词”。 $ ^{1} $因此，为了减少像比较文学那样的歧义，我们在学科的命名上使用“美术学”，而不使用“美术”这个名称来框定这个跨越中西双方的美术研究的工作，是为了使“中西比较美术学”中的“美术学”不让人往“美术作品”或“美术创作”方面认识。不仅如此，仅从名称上看，“美术学”是一个学科名称（1990年国务院学位委员会专业目录调整会议决定，将“美术历史与理论”专业正式改名为“美术学”，成为一级艺术学下属的二级学科），与 “美术”（Fine Art）这个词是有区别的。从学理上说，“比较美术学”中的“美术学”既是学科名称又是指美术研究，而作为“美术”不一定是美术研究，也不是一个正式的学科名称。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "7",
-      "category": "text_block",
-      "bbox": [
-        0.058857,
-        0.369464,
-        0.429657,
-        0.723609
-      ],
-      "reading_order": 2,
-      "text": "“美术”是个很宽泛的词。因其宽泛，就有各种理解。但一般情况下通常指美术作品和美术创作。正是这一问题，我们把中西比较美术学作为一个学科使用时，用“比较美术学”而不使用“比较美术”，避免引起学理上的混乱不清。所以如果用“比较美术”，就会引起很多误读，使用“比较美术学”，不但避免了像 “比较文学”那样成为一个“有缺陷的词”，也杜绝了在学理上的误读。当然，目前还有一些人把“比较美术学”误认为是“美术比较”，这就犯了文学界中有些人把“比较文学”当作“文学比较”一样的错误。如此一来，就会造成乱比附、比高低等随意性的、没有学理的、没有可比性的比较研究。法国著名比较文学学者巴柔有一段话对我们很有启发，当有人问他什么是比较文学时，他无不幽默地说：“我们什么也不比较，幸亏我们什么也不比较。” $ ^{2} $这就是说，比较文学不是方法，因而不是文学比较。同样，我们提出“比较美术学”也不是“美术比较”。因此，作为一项跨视域美术研究的学科而使用的名称，我们认为使用“比较美术学”比使用 “比较美术”显然更为科学更为规范，也避免造成把“比较美术学”当做“美术比较”的严重误读。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "6",
-      "category": "text_block",
-      "bbox": [
-        0.06135,
-        0.727099,
-        0.4290340000000001,
-        0.873642
-      ],
-      "reading_order": 3,
-      "text": "我们使用“比较美术学”的概念，是从它的研究对象、范围等学科性质特征和学理关系出发的。“美术”这个词来自于英文“Fine Art”，意思是“美的艺术”。通常情况下指的就是艺术家创作的美术作品，而不是指美术研究。而“美术学”作为一个学科，它包含了美术（Fine Art）在内的美术理论研究，即是对有关美术创作、美术活动、美术事项、美术史以及美术理论等的研究工作。当然，“美术”如果作为一个门类来认识，与“美术作品”是有区别的。但是，字面上的重叠",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
+  "eastmoney_62b4149b1612ce28d20f26cd5c5b2e18f80b26fca6e4452e090376a2fe72eae3.pdf_0": [
     {
       "block_id": "2",
-      "category": "text_block",
-      "bbox": [
-        0.571745,
-        0.117375,
-        0.941298,
-        0.446225
-      ],
-      "reading_order": 4,
-      "text": "很容易引起误读，如同“比较文学”中的“文学”一样。这也是我们不使用“比较美术”的原因之一。美术的产生不是孤立的，它必然和其他的学科文化发生这样或那样的联系，尤其是与神话、传说、文学、历史、哲学、宗教以及民间习俗等有紧密的联系，譬如，古希腊罗马的美术中的雕刻、绘画与神话的联系，中国汉代美术中的画像砖、帛画等与信仰、民俗等的联系，欧洲中世纪美术与宗教的联系，文艺复兴美术与科学和人文精神的联系，中国石窟美术与佛教的联系，以及不论中国还是西方现代美术、后现代美术（或艺术）与现代、后现代哲学思潮、美学的联系等等。因此，比较美术学有责任将美术与其他学科和文化的关系进行跨学科研究。不仅如此，更主要的是比较美术学是一项跨国别或民族、跨文化视域的研究工作。在复杂的世界艺术语境中，比较美术学的研究主体站在自身的文化立场，通视“他者”美术文化，作互为主体的互释研究。这种互释性的研究，也是比较美术学的主要任务，尤其是在当今的后现代话语的语境下，互释研究对他者的美术的认识和解读更为重要。因此，“比较美术学”的概念是科学的、规范的，是符合学理的。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": "trunc_6",
-      "ignore": false
-    },
-    {
-      "block_id": "1",
       "category": "title",
       "bbox": [
-        0.5944026067260169,
-        0.499769812107026,
-        0.7501070547834012,
-        0.5172349806897979
+        0.08637738645616976,
+        0.10290655152410523,
+        0.3780467791139539,
+        0.12812413924779648
       ],
-      "reading_order": 5,
-      "text": "二、 “比较美术学” 的中西视域",
+      "reading_order": 1,
+      "text": "常熟银行（601128. SH）",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1287,106 +1795,16 @@
       "ignore": false
     },
     {
-      "block_id": "4",
-      "category": "text_block",
+      "block_id": "16",
+      "category": "title",
       "bbox": [
-        0.572864,
-        0.54868,
-        0.940097,
-        0.8710455730319803
+        0.08743474216979796,
+        0.14108179858607103,
+        0.6007260786442599,
+        0.17088487413194445
       ],
-      "reading_order": 6,
-      "text": "我们在“比较美术学”前加上定语“中西”，表明了跨越视域的范围，即中国与西方诸国家或民族的视域关系。上世纪30年代向达的《明清之际中国美术所受西洋之影响》这项研究工作，就是一项跨越中国与西方国家的视域关系的比较美术的研究工作。而常任侠的《日本画和中国画的历史联系》（1960）属于跨越中国与日本视域关系的美术学研究工作，因此不属于中西视域的比较美术学的研究范畴。 “中西比较美术学”的名称构成了跨越中国与西方诸国或民族的美术研究的性质和特征。名称上用“中西比较美术学”，就是为了使这门学科的研究者更加明晰自身的研究范围，使研究者意识到“中西比较美术学”中的“中西”就是关于中国和西方国家美术间的“关系”的研究，即意识到中西比较美术学是要求在跨越中西视域的条件下完成的一项研究工作。换言之，这项跨中西视域的比较研究工作就是要求在跨越中西不同的国家、民族，跨越中西不同的文化，跨越中西不同材料与技法意义上承担的研究工作。我们必须理解为，中西比较美术学是中国至少与西方任何一个国家或民族美术之间跨视域“关系”的研究。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "0",
-      "category": "text_block",
-      "bbox": [
-        0.593986,
-        0.8808174278313935,
-        0.9388257866760702,
-        0.8977328756250208
-      ],
-      "reading_order": 7,
-      "text": "中国与西方国家或民族的美术交往关系，超越了中国与其他非西方国家或民",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "9",
-      "category": "page_footnote",
-      "bbox": [
-        0.06130000000000008,
-        0.8823751883001654,
-        0.4178010000000001,
-        0.913778
-      ],
-      "reading_order": -1,
-      "text": "$1$ [法]布吕奈尔、比叔瓦、卢梭.什么是比较文学[M.葛雷、张连奎译，北京：北京大学出版社，1989：15. $2$转引杨乃桥主编.比较文学概论[M].北京：北京大学出版社，2002：111.",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "8",
-      "category": "footer",
-      "bbox": [
-        0.8322010694577566,
-        0.9278355108551148,
-        0.9341242694025809,
-        0.9459826539014594
-      ],
-      "reading_order": -1,
-      "text": "第二章  中西比较美术学本体论",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "3",
-      "category": "footer",
-      "bbox": [
-        0.06328189033204988,
-        0.929951972335247,
-        0.1783852842620828,
-        0.9462286291122539
-      ],
-      "reading_order": -1,
-      "text": "中西比较美术学 ZHONGXIBIJIAOMEISHUXUE",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "10",
-      "category": "page_number",
-      "bbox": [
-        0.04192763900018693,
-        0.9307876180636246,
-        0.05557280308950543,
-        0.9473401468935586
-      ],
-      "reading_order": -1,
-      "text": "44",
+      "reading_order": 2,
+      "text": "营收增长稳健，看好微贷复苏持续",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1396,143 +1814,15 @@
     },
     {
       "block_id": "11",
-      "category": "page_number",
-      "bbox": [
-        0.9445100988135108,
-        0.9321601077982624,
-        0.9567314865967481,
-        0.946199312362373
-      ],
-      "reading_order": -1,
-      "text": "45",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    }
-  ],
-  "docstructbench_dianzishu_zhongwenzaixian-o.O-61522235.pdf_170": [
-    {
-      "block_id": "0",
-      "category": "figure",
-      "bbox": [
-        0.15498483926047157,
-        0.10863500000000012,
-        0.49616119749056664,
-        0.2866190698306876
-      ],
-      "reading_order": 1,
-      "text": null,
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "9",
-      "category": "figure_caption",
-      "bbox": [
-        0.28391786253221946,
-        0.2903584381051198,
-        0.37166120428489363,
-        0.3007859077047129
-      ],
-      "reading_order": 2,
-      "text": "(a）初始状态",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "0",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "8",
-      "category": "figure",
-      "bbox": [
-        0.505637720209488,
-        0.10940407271691281,
-        0.8453536172709093,
-        0.2856784413705866
-      ],
-      "reading_order": 3,
-      "text": null,
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "0",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "10",
-      "category": "figure_caption",
-      "bbox": [
-        0.617724624435471,
-        0.2898753463176801,
-        0.7062022200940253,
-        0.3013201300245506
-      ],
-      "reading_order": 4,
-      "text": "（b）最终状态",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "0",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "4",
-      "category": "figure_caption",
-      "bbox": [
-        0.40711899999999995,
-        0.3216840697735364,
-        0.5944013240046597,
-        0.334283
-      ],
-      "reading_order": 5,
-      "text": "图 3    水松生长情况对比",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "0",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "5",
-      "category": "title",
-      "bbox": [
-        0.10543899999999995,
-        0.35986346180225476,
-        0.41959923031024277,
-        0.37471244849812113
-      ],
-      "reading_order": 6,
-      "text": "3.3.2  美人蕉植株高度和开花情况",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "2",
       "category": "text_block",
       "bbox": [
-        0.10197199999999995,
-        0.3798920000000001,
-        0.8994912857762918,
-        0.5244835553632026
+        0.10450683778146243,
+        0.20232833471053685,
+        0.31425652172630286,
+        0.2252426017043937
       ],
-      "reading_order": 7,
-      "text": "美人焦植株高度及开花数见表7。实验发现美人焦最终高度不施肥组 <施苗木种植基质组 <施花木专用基质组，3组重复平均分别为 90.7～119.3 cm 、 118.7～150.3 cm， 112.7~163 cm ，可见苗木种植基质与花木专用基质的肥力较为显著，能明显促进美人蕉的生长。但从整体性来说，使用苗木种植基质组的美人蕉长势更为均匀，高度范围相差最小。这可能是由于施用的基质肥力越高，植株间的竞争越强，长势越好的植株越容易吸收土壤中的基质，使其生长更为旺盛，从而拉开植株间的差距。美人蕉开花数比较如图4所示，生长情况对比如图5所示。",
+      "reading_order": 3,
+      "text": "强烈推荐（维持）",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1541,16 +1831,70 @@
       "ignore": false
     },
     {
-      "block_id": "6",
+      "block_id": "18",
+      "category": "text_block",
+      "bbox": [
+        0.10275691744063917,
+        0.24162083813267896,
+        0.2364515967239426,
+        0.26015567616519764
+      ],
+      "reading_order": 4,
+      "text": "股价：7.15元",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "17",
       "category": "table_caption",
       "bbox": [
-        0.14067800000000003,
-        0.5378556084266601,
-        0.5968968106751344,
-        0.55009
+        0.10446305289369336,
+        0.27395958533653847,
+        0.17234692530329493,
+        0.2885871821998531
       ],
-      "reading_order": 8,
-      "text": "表 7美人蕉植株高度及开花数",
+      "reading_order": 5,
+      "text": "主要数据",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "15",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "15",
+      "category": "table",
+      "bbox": [
+        0.10190184440497545,
+        0.2956444895165598,
+        0.3861027927917296,
+        0.46331500191973823
+      ],
+      "reading_order": 6,
+      "text": null,
+      "latex": "\\begin{tabular}{|l|r|r|r|r|} \\hline\n行业 & 银行 \\\\ \\hline\n公司网址 & www.csrcbank.com \\\\ \\hline\n大股东/持股 & 交通银行股份有限公司/9.01\\% \\\\ \\hline\n实际控制人 & \\\\ \\hline\n总股本(百万股) & 2,741 \\\\ \\hline\n流通A股(百万股) & 2,643 \\\\ \\hline\n流通B/H股(百万股) & \\\\ \\hline\n总市值（元） & 196 \\\\ \\hline\n流通A股市值(元) & 189 \\\\ \\hline\n每股净资产(元) & 8.32 \\\\ \\hline\n资产负债率(\\%) & 92.1 \\\\ \\hline\n\\end{tabular}",
+      "html": "<table>\n<tr>\n <th>行业</th>\n <th>银行</th>\n</tr>\n<tr>\n <td>公司网址</td>\n <td>www.csrcbank.com</td>\n</tr>\n<tr>\n <td>大股东/持股</td>\n <td>交通银行股份有限公司/9.01％</td>\n</tr>\n<tr>\n <td>实际控制人</td>\n <td></td>\n</tr>\n<tr>\n <td>总股本(百万股)</td>\n <td>2,741</td>\n</tr>\n<tr>\n <td>流通A股(百万股)</td>\n <td>2,643</td>\n</tr>\n<tr>\n <td>流通B/H股(百万股)</td>\n <td></td>\n</tr>\n<tr>\n <td>总市值（元）</td>\n <td></td>\n</tr>\n<tr>\n <td>流通A股市值(元)</td>\n <td>196</td>\n</tr>\n<tr>\n <td>每股净资产(元)</td>\n <td>189</td>\n</tr>\n<tr>\n <td>资产负债率(%)</td>\n <td>8.32</td>\n</tr>\n<tr>\n <td>资产负债率(%)</td>\n <td>92.1</td>\n</tr>\n</table>",
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "3",
+      "category": "figure_caption",
+      "bbox": [
+        0.10416375935257742,
+        0.46745120317508015,
+        0.18721398298834024,
+        0.4810164492354434
+      ],
+      "reading_order": 7,
+      "text": "行情走势图",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1560,33 +1904,51 @@
     },
     {
       "block_id": "7",
-      "category": "table",
+      "category": "figure",
       "bbox": [
-        0.10184927199186379,
-        0.5555362941040173,
-        0.8992049413550299,
-        0.7957389999999999
+        0.12141006331429381,
+        0.4886181953625801,
+        0.36033806469505286,
+        0.6026305630675748
+      ],
+      "reading_order": 8,
+      "text": null,
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "19",
+      "category": "text_block",
+      "bbox": [
+        0.1039243577110083,
+        0.6189942449586004,
+        0.20055754047866314,
+        0.6341899121928419
       ],
       "reading_order": 9,
-      "text": null,
-      "latex": "\\begin{tabular}{|l|l|l|l|l|} \\hline\n\\multicolumn{2}{|c|}{\\multirow{2}{*}{参数}} & \\multicolumn{3}{c|}{美人蕉} \\\\\n\\cline{3-5}\n\\multicolumn{2}{|c|}{} & 不施肥 & 施苗木种植基质 & 施花木专用基质 \\\\ \\hline\n\\multirow{4}{*}{高度/cm} & 第一组 & 105$\\sim$126 & 120$\\sim$146 & 112$\\sim$160 \\\\\n\\cline{2-5}\n & 第二组 & 62$\\sim$101 & 112$\\sim$150 & 116$\\sim$167 \\\\\n\\cline{2-5}\n & 第三组 & 105$\\sim$131 & 124$\\sim$155 & 110$\\sim$162 \\\\\n\\cline{2-5}\n & 平均 & 90.7$\\sim$119.3 & 118.7$\\sim$150.3 & 112.7$\\sim$163 \\\\ \\hline\n\\multirow{4}{*}{开花数/（朵/株)} & 第一组 & 19 & 20 & 23 \\\\\n\\cline{2-5}\n & 第二组 & 19 & 23 & 26 \\\\\n\\cline{2-5}\n & 第三组 & 17 & 23 & 27 \\\\\n\\cline{2-5}\n & 平均 & 18 & 22 & 25 \\\\ \\hline\n\\end{tabular}",
-      "html": "<table>\n<thead>\n<tr>\n <th colspan=\"2\" rowspan=\"2\"></th>\n <th colspan=\"3\">美人蕉</th>\n</tr>\n<tr>\n <th>不施肥</th>\n <th>施苗木种植基质</th>\n <th>施花木专用基质</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td rowspan=\"4\">高度/cm</td>\n <td>第一组</td>\n <td>105~126</td>\n <td>120~146</td>\n <td>112～160</td>\n</tr>\n<tr>\n <td>第二组</td>\n <td>62~101</td>\n <td>112~150</td>\n <td>116~167</td>\n</tr>\n<tr>\n <td>第三组</td>\n <td>105~131</td>\n <td>124~155</td>\n <td>110~162</td>\n</tr>\n<tr>\n <td>平均</td>\n <td>90.7~119.3</td>\n <td>118.7~150.3</td>\n <td>112.7~163</td>\n</tr>\n<tr>\n <td rowspan=\"4\">开花数/（朵/株)</td>\n <td>第一组</td>\n <td>19</td>\n <td>20</td>\n <td>23 </td>\n</tr>\n<tr>\n <td>第二组</td>\n <td>19</td>\n <td>23</td>\n <td>26</td>\n</tr>\n<tr>\n <td>第三组</td>\n <td>17</td>\n <td>23</td>\n <td>27</td>\n</tr>\n<tr>\n <td>平均</td>\n <td>18</td>\n <td>22</td>\n <td>25</td>\n</tr>\n</tbody>\n</table>",
+      "text": "相关研究报告",
+      "latex": null,
+      "html": null,
       "image_path": null,
       "parent_block_id": null,
       "truncated_group_id": null,
       "ignore": false
     },
     {
-      "block_id": "1",
+      "block_id": "13",
       "category": "text_block",
       "bbox": [
-        0.10221186129534991,
-        0.8052676065157771,
-        0.8992163467616254,
-        0.8845329999999999
+        0.10137705604729055,
+        0.6411506799077611,
+        0.38437650819508246,
+        0.6689841408315668
       ],
       "reading_order": 10,
-      "text": "经测量发现美人蕉最终开花数不施肥组 <施苗木种植基质组 <施花木专用基质组，3组重复平均分别为18朵/株、22朵/株、25朵/株，可见苗木种植基质与花木专用基质都能提高美人蕉的开花数，尤其是施用花术专用基质，能使美人蕉充分展示作为园林植物的花卉观赏价值。",
+      "text": "【平安证券】常熟银行（601128.SH）*季报点评*息差表现优于同业，看好微贷复苏*强烈推荐20230420",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1595,36 +1957,16 @@
       "ignore": false
     },
     {
-      "block_id": "3",
-      "category": "page_number",
-      "bbox": [
-        0.8401830929314854,
-        0.8992076887880426,
-        0.8708538612604636,
-        0.9096889160942032
-      ],
-      "reading_order": -1,
-      "text": "163",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    }
-  ],
-  "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185": [
-    {
-      "block_id": "10",
+      "block_id": "24",
       "category": "text_block",
       "bbox": [
-        0.13642,
-        0.12200899999999999,
-        0.8753539999999999,
-        0.191218
+        0.10427468826040491,
+        0.6724082418783209,
+        0.3848610024979126,
+        0.6970652154013589
       ],
-      "reading_order": 1,
-      "text": "54.3% ；长度在 1000m及以上的侵蚀沟道数量14.70万条，占总数的 22.0% ,面积8.56万 $ km^{2} $ ，占总面积的 45.7% 。西北黄土高原区侵蚀沟道数量、长度与面积见表6-3-2。",
+      "reading_order": 11,
+      "text": "【平安证券】常熟银行（601128.SH）*事项点评*盈利维持快增，存贷扩张积极*强烈推荐20230410",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1633,142 +1975,124 @@
       "ignore": false
     },
     {
-      "block_id": "0",
-      "category": "table_caption",
+      "block_id": "23",
+      "category": "text_block",
       "bbox": [
-        0.174966,
-        0.197133,
-        0.6867249999999999,
-        0.21902
+        0.10427468826040492,
+        0.7022352259787702,
+        0.38261181360622915,
+        0.7249037338951116
       ],
-      "reading_order": 2,
-      "text": "表 6-3-2西北黄土高原区侵蚀沟道数量、长度与面积",
+      "reading_order": 12,
+      "text": "【平安证券】常熟银行（601128.SH】*年报点评*盈利维持高增，看好微贷复苏*强烈推荐20230324",
       "latex": null,
       "html": null,
       "image_path": null,
-      "parent_block_id": "6",
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "26",
+      "category": "table_caption",
+      "bbox": [
+        0.10266279116677877,
+        0.7291124708620405,
+        0.1885912824705996,
+        0.7450198146101191
+      ],
+      "reading_order": 13,
+      "text": "证券分析师",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "33",
+      "category": "text_block",
+      "bbox": [
+        0.10245470584804703,
+        0.7562822281293415,
+        0.3573518962878574,
+        0.7897768451627544
+      ],
+      "reading_order": 14,
+      "text": "袁喆奇\n投资咨询资格编号 S1060520080003 YUANZHEQI052@pingan.com.cn",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "35",
+      "category": "text_block",
+      "bbox": [
+        0.10245470584804704,
+        0.7878065735725538,
+        0.3740664661527631,
+        0.822286326401067
+      ],
+      "reading_order": 17,
+      "text": "黄韦涵\n投资咨询资格编号 S1060523070003 HUANGWEIHAN235@pingan.com.cn",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "25",
+      "category": "table_caption",
+      "bbox": [
+        0.10381619373461529,
+        0.8229250109148122,
+        0.17129024395305176,
+        0.8372008322271904
+      ],
+      "reading_order": 20,
+      "text": "研究助理",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "30",
+      "category": "text_block",
+      "bbox": [
+        0.10343425784729296,
+        0.8457099580553008,
+        0.3351167679191789,
+        0.8805180894821808
+      ],
+      "reading_order": 21,
+      "text": "许淼\n一般证券从业资格编号 S1060123020012 XUMlAO533@pingan.com.cn",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
       "truncated_group_id": null,
       "ignore": false
     },
     {
       "block_id": "6",
-      "category": "table",
+      "category": "title",
       "bbox": [
-        0.13398191208820587,
-        0.22431638667490603,
-        0.8751856742251757,
-        0.3704672630924685
+        0.4064271310304947,
+        0.2030613956288395,
+        0.4565653175745846,
+        0.21979302300347223
       ],
-      "reading_order": 3,
-      "text": null,
-      "latex": "\\begin{tabular}{|l|l|l|l|l|l|l|l|l|l|} \\hline\n\\multicolumn{1}{|c|}{\\multirow{2}{*}{侵蚀沟道级别^{\\textcircled{1}}}} & \\multicolumn{3}{c|}{沟道数量/万条} & \\multicolumn{3}{c|}{沟道长度/万km} & \\multicolumn{3}{c|}{沟道面积/万km^{2}} \\\\ \\cline{2-10} \n & 丘陵沟壑区 & 高原沟壑区 & 合计 & 丘陵沟壑区 & 高原沟壑区 & 合计 & 丘陵沟壑区 & 高原沟壑区 & 合计 \\\\ \\hline\n合计 & 55.64 & 11.03 & 66.67 & 47.1 & 9.23 & 56.33 & 15.67 & 3.05 & 18.72 \\\\ \\hline\n500（含）～1000m & 43.31 & 8.66 & 51.97 & 29.76 & 5.97 & 35.73 & 8.43 & 1.73 & 10.16 \\\\ \\hline\n1000m及以上 & 12.33 & 2.37 & 14.70 & 17.34 & 3.26 & 20.6 & 7.24 & 1.32 & 8.56 \\\\ \\hline\n\\end{tabular}",
-      "html": "<table>\n<thead>\n<tr>\n <th rowspan=\"2\">侵蚀沟道级别<sup>①</sup></th>\n <th colspan=\"3\">沟道数量/万条</th>\n <th colspan=\"3\">沟道长度/万km</th>\n <th colspan=\"3\">沟道面积/万km<sup>2</sup></th>\n</tr>\n<tr>\n <th>丘陵沟壑区</th>\n <th>高原沟壑区</th>\n <th>合计</th>\n <th>丘陵沟壑区</th>\n <th>高原沟壑区</th>\n <th>合计</th>\n <th>丘陵沟壑区</th>\n <th>高原沟壑区</th>\n <th>合计</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>合计</td>\n <td>55.64</td>\n <td>11.03</td>\n <td>66.67</td>\n <td>47.1</td>\n <td>9.23</td>\n <td>56.33</td>\n <td>15.67</td>\n <td>3.05</td>\n <td>18.72</td>\n</tr>\n<tr>\n <td>500（含）～1000m</td>\n <td>43.31</td>\n <td>8.66</td>\n <td>51.97</td>\n <td>29.76</td>\n <td>5.97</td>\n <td>35.73</td>\n <td>8.43</td>\n <td>1.73</td>\n <td>10.16</td>\n</tr>\n<tr>\n <td>1000m及以上</td>\n <td>12.33</td>\n <td>2.37</td>\n <td>14.70</td>\n <td>17.34</td>\n <td>3.26</td>\n <td>20.60</td>\n <td>7.24</td>\n <td>1.32</td>\n <td>8.56</td>\n</tr>\n</tbody>\n</table>",
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "2",
-      "category": "table_footnote",
-      "bbox": [
-        0.153107,
-        0.373151,
-        0.4573070000000001,
-        0.389766
-      ],
-      "reading_order": 4,
-      "text": "$ \\textcircled{1} $侵蚀沟道级别用侵蚀沟道的长度表示。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "6",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "3",
-      "category": "text_block",
-      "bbox": [
-        0.134538,
-        0.39866,
-        0.876014,
-        0.560144
-      ],
-      "reading_order": 5,
-      "text": "在西北黄土高原区中，甘肃省侵蚀沟道数量最多，占区域侵蚀沟道总数量的 40.3% ；其次为陕西省，占 21.1% ：侵蚀沟道数量最少的为宁夏回族自治区，占 2.51% 。侵蚀沟道面积与数量基本一致，甘肃省和陕西省面积较大，占区域侵蚀沟道总面积的比例分别达到 28.9%和 23.9% ：宁夏回族自治区、河南省及内蒙古自治区侵蚀沟道面积较小，分别占 5.3%、6.2%、7.5% 。西北黄土高原区各省（自治区）侵蚀沟道数量与面积见附表A32，各省（自治区）侵蚀沟道面积占全区沟道面积比例见图 6-3-1。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "1",
-      "category": "figure",
-      "bbox": [
-        0.156975,
-        0.570522,
-        0.463158,
-        0.768384
-      ],
-      "reading_order": 6,
-      "text": null,
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "4",
-      "category": "figure_caption",
-      "bbox": [
-        0.189717,
-        0.77349,
-        0.43307000000000007,
-        0.832849
-      ],
-      "reading_order": 7,
-      "text": "图 6-3-1西北黄土高原区各省（自治区）侵蚀沟道面积占全区沟道面积比例",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "1",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "7",
-      "category": "text_block",
-      "bbox": [
-        0.48082900000000006,
-        0.562877,
-        0.87514,
-        0.70085
-      ],
-      "reading_order": 8,
-      "text": "按西北黄土高原区侵蚀类型统计，高原沟壑区侵蚀沟道共11.03万条，沟道面积3.05万 $ km^{2} $ ；丘陵沟壑区侵蚀沟道共 55.64万条，沟道面积15.67万 $ km^{2} $ 。高原沟壑区侵蚀沟道数量占侵蚀沟道总数的 16.5% ，丘陵沟壑区占 83.5%。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "5",
-      "category": "text_block",
-      "bbox": [
-        0.477897,
-        0.70455,
-        0.875873,
-        0.841994
-      ],
-      "reading_order": 9,
-      "text": "高原沟壑区侵蚀沟道主要分布于甘肃省东部、陕西省延安南部和渭河以北、山西省南部等地区，平均沟道纵比为 20.42% ，沟道沟壑密度1.25km/ $ km^{2} $ 。丘陵沟壑区依据地形地貌差异分为5个副区。其中，第一、第二副区主要分布于陕",
+      "reading_order": 24,
+      "text": "事项：",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1780,31 +2104,13 @@
       "block_id": "9",
       "category": "text_block",
       "bbox": [
-        0.136356,
-        0.846223,
-        0.875873,
-        0.914945
+        0.40642676223800983,
+        0.2222549047225561,
+        0.9268258915927114,
+        0.27369322165464743
       ],
-      "reading_order": 10,
-      "text": "西省北部、山西省西北部和内蒙古自治区南部，平均沟道纵比分别为 19.93%、14.06% ，沟壑密度分别为3.4～7.6km/ $ km^{2} $ 、3.0~ 5.0km/ $ km^{2} $ ；第三、第四副区主要分布于青海省东部、甘肃省中部、河南省西部，平均沟道纵",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": "trunc_5",
-      "ignore": false
-    },
-    {
-      "block_id": "11",
-      "category": "header",
-      "bbox": [
-        0.139198,
-        0.087421,
-        0.3865140000000001,
-        0.106819
-      ],
-      "reading_order": -1,
-      "text": "第六章    水土流失与治理情况",
+      "reading_order": 25,
+      "text": "常熟银行发布2023年半年报，上半年公司实现营业收入49.1亿元，同比增长 12.4% ：归母净利润14.5亿元，同比增长 20.8% ；年化ROE 12.40% ，同比提升0.68个百分点。2023年6月末总资产3178亿元，较年初增长 10.4%。",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1813,90 +2119,16 @@
       "ignore": false
     },
     {
-      "block_id": "8",
-      "category": "page_number",
-      "bbox": [
-        0.159283,
-        0.927012,
-        0.19474399999999997,
-        0.941627
-      ],
-      "reading_order": -1,
-      "text": "174",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    }
-  ],
-  "docstructbench_dianzishu_zhongwenzaixian-o.O-61569294.pdf_128": [
-    {
-      "block_id": "1",
+      "block_id": "12",
       "category": "title",
       "bbox": [
-        0.7363123979266696,
-        0.02631499999999996,
-        0.8638859999999998,
-        0.052162999999999946
+        0.40635691294137083,
+        0.29167569152310363,
+        0.49712976184856494,
+        0.3093482645148905
       ],
-      "reading_order": 1,
-      "text": "傩与社火",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "4",
-      "category": "text_block",
-      "bbox": [
-        0.539738,
-        0.098814,
-        0.933346,
-        0.2974
-      ],
-      "reading_order": 2,
-      "text": "场子设在村边低洼处一块地里，四面土坡都是看台。几张桌子一字排开当主席台，手动探照灯（一位老乡专门负责的一只大灯）一打，高音喇叭响起来：“喂，老乡们，咱村的老虎火开始啦，没吃完饭的快点，抓紧点啦！”一阵催促，一番叮咛，乡音乡味乡亲，土得掉渣，香得可心。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "3",
-      "category": "text_block",
-      "bbox": [
-        0.537066,
-        0.306856,
-        0.9324549999999999,
-        0.715374
-      ],
-      "reading_order": 3,
-      "text": "终于开始了，一阵激情四射的起火当头，欢声雷动。高音喇叭里主持人老乡不紧不慢地介绍，场子里壮汉们步调一致地装火，点火，放！一拨又一拨冲天而起的烟火，变换着色彩、姿态和声响，沸腾了宁静的夜空。从没见过这样的烟火阵势，真真五花八门，匪夷所思。各种火仿佛长着眼晴长着腿，机灵诡谲，一 会儿这样弯曲，一会儿那样缠绕，一会儿一条横线，一会儿遍地开花。你听听名字吧，什么张飞蹬鼓，火烧战船，金盏玉台盘，拖白莲，星星草，伞火，老虎火，葡萄火，锅子火，老杆火，七节火，起火，平火，喷花，宫花······据说光锅子火火谱上就有90多种。最感人是伞火，最壮观是老虎火，最气势磅礴是老杆火。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "5",
-      "category": "figure",
-      "bbox": [
-        0.1161832014389599,
-        0.4977168441553094,
-        0.4902309496402601,
-        0.6779435779223455
-      ],
-      "reading_order": 4,
-      "text": null,
+      "reading_order": 26,
+      "text": "平安观点：",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -1906,33 +2138,177 @@
     },
     {
       "block_id": "0",
-      "category": "figure_footnote",
+      "category": "text_block",
       "bbox": [
-        0.11496099999999998,
-        0.681331,
-        0.480964,
-        0.716635
+        0.404690979807949,
+        0.31365998219714897,
+        0.9379994881724615,
+        0.4707267832576956
       ],
-      "reading_order": 5,
-      "text": "这个绑着火种的木架子，四面都有谜语，这一笔娟秀的行书，不知是出自谁人之手。",
+      "reading_order": 27,
+      "text": "盈利表现亮眼，村银贡献持续提升。公司上半年归母净利润同比增长 20.8% ( vs +20.6% ，23Q1），保持快速增长。营业收入实现同比增长 12.4% ( vs +13.3% ，23Q1），增速依然稳健，分项观察边际放缓仍然主要受到息差收窄和规模增长放缓的影响，导致净利息收入同比增速较1季度下滑 2.8个百分点至 14.9% ，与行业趋势一致。不过在二季度利率下行、债市走牛的背景下，公司交易类收入增长表现较好，上半年实现投资收益同比增幅 25.9% (vs - 19.7% ，23Q1），22H1 占比达到 10% 。分板块来看，公司村镇银行业务表现保持强势，上半年实现营收同比增长 22.4% ，占公司营收比重较22年提升2pct至 24% 。",
       "latex": null,
       "html": null,
       "image_path": null,
-      "parent_block_id": "5",
+      "parent_block_id": null,
       "truncated_group_id": null,
       "ignore": false
     },
     {
-      "block_id": "2",
-      "category": "page_number",
+      "block_id": "5",
+      "category": "text_block",
       "bbox": [
-        0.8621049999999999,
-        0.963763,
-        0.933346,
-        0.980785
+        0.4035978289864539,
+        0.4870570516993857,
+        0.9289077251699396,
+        0.6818969204894498
+      ],
+      "reading_order": 28,
+      "text": "- 息差小幅收窄，看好微贷持续复苏。公司上半年年化净息差 3.00% ( vs 3.02% ，23Q1），保持相对稳定，我们按期初期末余额测算2季度单季净息差较1季度环比收窄15BP至 2.78% ，背后可以看到资负两端均有拖累，2季度生息资产收益率环比下降9BP至 4.94% ，计息负债收益率环比抬升7BP至 2.34% ，预计主要与贷款利率的持续下行和存款定期化趋势的延续有关。规模方面，上半年末公司总资产较年初增长 10.4% ，同比增速（ 15.6% ）较1季度（ 18.0% ）有所放缓，其中贷款较年初增长 11.0%，存款较年初增长 13.5% 。不过从信贷增量结构来看，2季度零售端投放力度加大，贡献了 71%的信贷增量（vs 38% ，23Q1），其中个人经营性贷款投放为主要驱动因素，较年初增长 14.0% (vs零售贷款较年初增长 9.8%),展望全年，我们继续看好区域经济修复背景下公司微贷投放的持续复苏。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": "trunc_0",
+      "ignore": false
+    },
+    {
+      "block_id": "14",
+      "category": "text_block",
+      "bbox": [
+        0.4093197917650113,
+        0.6973377195178952,
+        0.9283750413047583,
+        0.7842169867621528
+      ],
+      "reading_order": 29,
+      "text": "- 资产质量优异，风险抵补能力夯实。2季度末不良率 0.75% ，环比持平，保持近年来最优。前瞻性指标方面，2季度末关注率环比1季度抬升1BP至 0.83% ，仍然位于同业低位，公司整体资产质量处于同业优异水平。拨备方面，2季度拨备覆盖率 550% ，环比提升3pct，保持在同业高位，拨贷比环比持平于 4.12% ，风险抵补能力仍然保持突出。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": "trunc_0",
+      "ignore": false
+    },
+    {
+      "block_id": "10",
+      "category": "table",
+      "bbox": [
+        0.40538625112112914,
+        0.8101958446013622,
+        0.9300192657194108,
+        0.9475289630074787
+      ],
+      "reading_order": 30,
+      "text": null,
+      "latex": "\\begin{tabular}{|l|l|l|l|l|l|} \\hline\n & 2021A & 2022A & 2023E & 2024E & 2025E \\\\ \\hline\n营业收入(百万元) & 7,655 & 8,809 & 10,122 & 11,775 & 13,727 \\\\ \\hline\nYOY(\\%) & 16.3 & 15.1 & 14.9 & 16.3 & 16.6 \\\\ \\hline\n归母净利润(百万元) & 2,188 & 2,744 & 3,426 & 4,177 & 5,063 \\\\ \\hline\nYOY(\\%) & 21.4 & 25.4 & 24.8 & 21.9 & 21.2 \\\\ \\hline\nROE(\\%) & 11.6 & 13.2 & 15.1 & 16.7 & 18.0 \\\\ \\hline\nEPS(摊薄/元) & 0.80 & 1.00 & 1.25 & 1.52 & 1.85 \\\\ \\hline\nP/E(倍) & 9.0 & 7.1 & 5.7 & 4.7 & 3.9 \\\\ \\hline\nP/B(倍) & 1.0 & 0.9 & 0.8 & 0.7 & 0.7 \\\\ \\hline\n\\end{tabular}",
+      "html": "<table>\n<thead>\n<tr>\n <th></th>\n <th>2021A</th>\n <th>2022A</th>\n <th>2023E</th>\n <th>2024E</th>\n <th>2025E</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>营业收入(百万元)</td>\n <td>7,655</td>\n <td>8,809</td>\n <td>10,122</td>\n <td>11,775</td>\n <td>13,727</td>\n</tr>\n<tr>\n <td>YOY(%)</td>\n <td>16.3</td>\n <td>15.1</td>\n <td>14.9</td>\n <td>16.3</td>\n <td>16.6</td>\n</tr>\n<tr>\n <td>归母净利润(百万元)</td>\n <td>2,188</td>\n <td>2,744</td>\n <td>3,426</td>\n <td>4,177</td>\n <td>5,063</td>\n</tr>\n<tr>\n <td>YOY(%)</td>\n <td>21.4</td>\n <td>25.4</td>\n <td>24.8</td>\n <td>21.9</td>\n <td>21.2</td>\n</tr>\n<tr>\n <td>ROE(%)</td>\n <td>11.6</td>\n <td>13.2</td>\n <td>15.1</td>\n <td>16.7</td>\n <td>18.0</td>\n</tr>\n<tr>\n <td>EPS(摊薄/元)</td>\n <td>0.80</td>\n <td>1.00</td>\n <td>1.25</td>\n <td>1.52</td>\n <td>1.85</td>\n</tr>\n<tr>\n <td>P/E(倍)</td>\n <td>9.0</td>\n <td>7.1</td>\n <td>5.7</td>\n <td>4.7</td>\n <td>3.9</td>\n</tr>\n<tr>\n <td>P/B(倍)</td>\n <td>1.0</td>\n <td>0.9</td>\n <td>0.8</td>\n <td>0.7</td>\n <td>0.7</td>\n</tr>\n</tbody>\n</table>",
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "1",
+      "category": "header",
+      "bbox": [
+        0.10553067947802587,
+        0.04113952115050748,
+        0.3191061060234139,
+        0.07625875228490585
       ],
       "reading_order": -1,
-      "text": "一 一 五",
+      "text": "平安证券",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "20",
+      "category": "header",
+      "bbox": [
+        0.014879982548603682,
+        0.04209636088536661,
+        0.04693138046416504,
+        0.1464712256915259
+      ],
+      "reading_order": -1,
+      "text": "公司报告",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "8",
+      "category": "header",
+      "bbox": [
+        0.8876156720519094,
+        0.05039673503647502,
+        0.929572584261707,
+        0.07047399537176148
+      ],
+      "reading_order": -1,
+      "text": "银行",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "4",
+      "category": "header",
+      "bbox": [
+        0.7646724827700151,
+        0.07673699794671475,
+        0.9306696681457703,
+        0.09361932868631477
+      ],
+      "reading_order": -1,
+      "text": "2023 年 08 月 25 日",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "22",
+      "category": "header",
+      "bbox": [
+        0.013966494026316745,
+        0.2568123756552633,
+        0.045109529305674516,
+        0.4172095862842757
+      ],
+      "reading_order": -1,
+      "text": "公 司 半 年 报 点 评",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "21",
+      "category": "header",
+      "bbox": [
+        0.017230529796119,
+        0.5787677162812617,
+        0.05048390889417463,
+        0.6972183261658813
+      ],
+      "reading_order": -1,
+      "text": "证券研究报告",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -3327,496 +3703,6 @@
       ],
       "reading_order": -1,
       "text": "五年级·下·20.金学塔/习作：中国的世界文化遗产/第七单元测查卷",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    }
-  ],
-  "notes_1ba14cb325bc448f7201b20502ecf2b5_15": [
-    {
-      "block_id": "7",
-      "category": "title",
-      "bbox": [
-        0.3522708106905496,
-        0.1645273457203275,
-        0.5998115758198544,
-        0.18916682002717966
-      ],
-      "reading_order": 1,
-      "text": "笔记三天气与气候",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "9",
-      "category": "title",
-      "bbox": [
-        0.10395648067021572,
-        0.19299962714157892,
-        0.22617973345280995,
-        0.21982927694237342
-      ],
-      "reading_order": 2,
-      "text": "多变的天气",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "3",
-      "category": "title",
-      "bbox": [
-        0.1083770175305968,
-        0.227216799767358,
-        0.2716916188673141,
-        0.25025395747975
-      ],
-      "reading_order": 3,
-      "text": "1. 天气及其影响",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "1",
-      "category": "text_block",
-      "bbox": [
-        0.13393134228341821,
-        0.25389845437097064,
-        0.8434617361533563,
-        0.3492120169012491
-      ],
-      "reading_order": 4,
-      "text": "(1) 含义：是一个地方短时间里阴晴，风雨，冷热等大气状况.\n\t(2) 特点：短时间(时间). 相差大(空间). 变化大(变化）\n\t（3）影响：天气对交通、生活、农业生产、军事等人类活动有着深刻的影响。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "4",
-      "category": "title",
-      "bbox": [
-        0.10214355005011738,
-        0.3828972200507296,
-        0.3340386601332142,
-        0.40634575557941427
-      ],
-      "reading_order": 8,
-      "text": "2. 明天的天气怎么样？",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "2",
-      "category": "text_block",
-      "bbox": [
-        0.07960900968615112,
-        0.41164620356449705,
-        0.9298713601225379,
-        0.6905320128174225
-      ],
-      "reading_order": 9,
-      "text": "（1）天气预报：是气象工作者通过对天气资料的分析，发布将要出现的天气状况。\n\t（2）天气预报的制作过程：\n\t/t 世界各地获取气象信息—卫星传输接收—对信息加工处理—分析判断得出结论一预报\n\t（3）天气预报的形式：电视、报纸、互联网、广播、手机短信、打电话\n\t（4）天气预报的内容：\n\t/t 卫星云图：蓝色表示海洋，绿色表示陆地，白色表示云区\n\t/t 城市天气预报：说明一日内阴晴，风，气温和降水等常规情况、分外还有沙尘景、空气质量、海浪、冰雹、大雾等特殊预报。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "16",
-      "category": "table_caption",
-      "bbox": [
-        0.09324982199231582,
-        0.726328466153311,
-        0.3505447939306166,
-        0.7513092882949589
-      ],
-      "reading_order": 17,
-      "text": "3. 我们需要洁净的空气",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "11",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "11",
-      "category": "table",
-      "bbox": [
-        0.14294783458163499,
-        0.7524929510046527,
-        0.845191712567263,
-        0.9395721309025998
-      ],
-      "reading_order": 18,
-      "text": null,
-      "latex": "\\begin{tabular}{|c|c|c|} \\hline\n空气质量级别 & 空气污染指数 &空气质量状况 \\\\ \\hline\n一级 & 1$\\sim$50 & 优 \\\\ \\hline\n二级 & 51$\\sim$100 & 良 \\\\ \\hline\n三级 & 100$\\sim$200 & 轻度污染 \\\\ \\hline\n四级 & 200$\\sim$300 & 中度污染 \\\\ \\hline\n五级 & 2300 & 重度污染\\\\ \\hline\n\\end{tabular}",
-      "html": "<table>\n<thead>\n<tr>\n <th>空气质量级别</th>\n <th>空气污染指数</th>\n <th>空气质量状况</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>一级</td>\n <td>1~50</td>\n <td>优</td>\n</tr>\n<tr>\n <td>二级</td>\n <td>51~100</td>\n <td>良</td>\n</tr>\n<tr>\n <td>三级</td>\n <td>100~200</td>\n <td>轻度污染</td>\n</tr>\n<tr>\n <td>四级</td>\n <td>200~300</td>\n <td>中度污染</td>\n</tr>\n<tr>\n <td>五级</td>\n <td>2300</td>\n <td>重度污染</td>\n</tr>\n</tbody>\n</table>",
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "19",
-      "category": "header",
-      "bbox": [
-        0.7719456272518831,
-        0.06699310446009374,
-        0.9670684214328809,
-        0.11159404342722987
-      ],
-      "reading_order": -1,
-      "text": "NO. Date",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "12",
-      "category": "page_number",
-      "bbox": [
-        0.48362172473606685,
-        0.9461179443207673,
-        0.5178357991811643,
-        0.9676444950461693
-      ],
-      "reading_order": -1,
-      "text": "10",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    }
-  ],
-  "notes_f7f010b78016aeebd76e56d9283eb67f_49": [
-    {
-      "block_id": "10",
-      "category": "text_block",
-      "bbox": [
-        0.1531034863858431,
-        0.10679486803569971,
-        0.7375688162716101,
-        0.16815641998700417
-      ],
-      "reading_order": 1,
-      "text": "——Which hotel have you booked for your holiday? (为了度假你预订了哪家旅馆？)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "7",
-      "category": "text_block",
-      "bbox": [
-        0.14890875913785911,
-        0.16914612243783184,
-        0.8116756643193269,
-        0.20576511311844897
-      ],
-      "reading_order": 2,
-      "text": "——The biggest one in Haikou. (海口那家最大的旅馆.)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "1",
-      "category": "text_block",
-      "bbox": [
-        0.11814742598597665,
-        0.1968577910610017,
-        0.9417122090068302,
-        0.2641575577172711
-      ],
-      "reading_order": 3,
-      "text": "(4) 疑问代词不分单复数，视它所替代的人或事物决定单复数，但是通常用单数; 如果修饰名词，则以名词的单复数为准。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "4",
-      "category": "text_block",
-      "bbox": [
-        0.14890875913785914,
-        0.26019874791396136,
-        0.8004897249913696,
-        0.30176625084871594
-      ],
-      "reading_order": 4,
-      "text": "如：Who is（are）in that playhouse? (谁在游戏房里?)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "5",
-      "category": "text_block",
-      "bbox": [
-        0.19505075886568288,
-        0.2948383336929236,
-        0.5194429993764436,
-        0.32848821702105835
-      ],
-      "reading_order": 5,
-      "text": "What is that? (那是什么?)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "11",
-      "category": "text_block",
-      "bbox": [
-        0.19075825718635644,
-        0.3221679626544381,
-        0.5752749215848874,
-        0.35878695333505534
-      ],
-      "reading_order": 6,
-      "text": "What are those? (那些是什么?)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "6",
-      "category": "text_block",
-      "bbox": [
-        0.18936001477036182,
-        0.3577972508842279,
-        0.7920024960640594,
-        0.39441624156484506
-      ],
-      "reading_order": 7,
-      "text": "What co lours do they have? (它们有\n哪些颜色?)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "12",
-      "category": "title",
-      "bbox": [
-        0.10590743745946932,
-        0.38623979893209465,
-        0.6400360403694286,
-        0.4198896822602293
-      ],
-      "reading_order": 8,
-      "text": "10. 相互代词：表示相互关系的词叫相互代词。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "13",
-      "category": "text_block",
-      "bbox": [
-        0.10473017886786815,
-        0.42179988056850626,
-        0.9254984770567322,
-        0.5088936962413256
-      ],
-      "reading_order": 9,
-      "text": "each other，one another是相互代词，译为 \"互相”，可以通用。each other表示两者之间，而one another表示许多人之间, 它们有所有格形式: each other's，one another's.",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "0",
-      "category": "text_block",
-      "bbox": [
-        0.1480756937637026,
-        0.5118628035938082,
-        0.8178338110251437,
-        0.5761934628975953
-      ],
-      "reading_order": 10,
-      "text": "如：We must help each other when we ate in trouble. (我们身处困境时要互相帮助.)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "15",
-      "category": "text_block",
-      "bbox": [
-        0.19841242073951032,
-        0.5761934628975954,
-        0.914312537728775,
-        0.6454726344555198
-      ],
-      "reading_order": 11,
-      "text": "They sat there Without talking to one another/each other. (他们坐在那儿，互相都不说话。)",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "14",
-      "category": "title",
-      "bbox": [
-        0.36252109052930614,
-        0.6680821810865641,
-        0.4953541200487986,
-        0.6987629570622166
-      ],
-      "reading_order": 12,
-      "text": "四. 数 词",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "9",
-      "category": "text_block",
-      "bbox": [
-        0.1055632442420251,
-        0.6968735688974727,
-        0.9263315424308892,
-        0.7572454183979497
-      ],
-      "reading_order": 13,
-      "text": "1. 分类：数词有基数词和序数词两种, 英语的数词可作句子的主语. 宾语.表语和定语。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "3",
-      "category": "table_caption",
-      "bbox": [
-        0.09857203216205183,
-        0.7562557159471222,
-        0.4117783333448552,
-        0.7889158968244295
-      ],
-      "reading_order": 14,
-      "text": "2. 基数词：表示数目的词。",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "16",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "16",
-      "category": "table",
-      "bbox": [
-        0.08738609283409458,
-        0.7790188723161545,
-        0.8704018457911028,
-        0.9264845374894513
-      ],
-      "reading_order": 15,
-      "text": null,
-      "latex": "\\begin{tabular}{|l|l|l|l|l|l|} \\hline\n1 one & 5 five & 9 nine & 13 thirteen & 17 seventeen & 30 thirty \\\\ \\hline\n2 two & 6 six & 10 ten & 14 fourteen & 18 eighteen & 40 forty \\\\ \\hline\n3 three & 7 seven & 11 eleven & 15 fifteen & 19 nineteen & 50 fifty \\\\ \\hline\n4 four & 8 eight & 12 twelve & 16 sixteen & 20 twenty & 60 sixty\n\\\\ \\hline\n\\end{tabular}",
-      "html": "<table>\n<thead>\n<tr>\n <th>1 one</th>\n <th>5 five</th>\n <th>9 nine</th>\n <th>13 thirteen</th>\n <th>17 seventeen</th>\n <th>30 thirty</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>2 two</td>\n <td>6 six</td>\n <td>10 ten</td>\n <td>14 fourteen</td>\n <td>18 eighteen</td>\n <td>40 forty</td>\n</tr>\n<tr>\n <td>3 three</td>\n <td>7 seven</td>\n <td>11 eleven</td>\n <td>15 fifteen</td>\n <td>19 nineteen</td>\n <td>50 fifty</td>\n</tr>\n<tr>\n <td>4 four</td>\n <td>8 eight</td>\n <td>12 twelve</td>\n <td>16 sixteen</td>\n <td>20 twenty</td>\n <td>60 sixty</td>\n</tr>\n</tbody>\n</table>",
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "2",
-      "category": "header",
-      "bbox": [
-        0.7719441472758424,
-        0.05370102559820661,
-        0.9499022729478896,
-        0.09688804163431541
-      ],
-      "reading_order": -1,
-      "text": "NO. Date",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "8",
-      "category": "page_number",
-      "bbox": [
-        0.47330099964862016,
-        0.9344021570960711,
-        0.5110535448804757,
-        0.9591447183667585
-      ],
-      "reading_order": -1,
-      "text": "44",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -5845,324 +5731,18 @@
       "ignore": false
     }
   ],
-  "eastmoney_62b4149b1612ce28d20f26cd5c5b2e18f80b26fca6e4452e090376a2fe72eae3.pdf_0": [
-    {
-      "block_id": "2",
-      "category": "title",
-      "bbox": [
-        0.08637738645616976,
-        0.10290655152410523,
-        0.3780467791139539,
-        0.12812413924779648
-      ],
-      "reading_order": 1,
-      "text": "常熟银行（601128. SH）",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "16",
-      "category": "title",
-      "bbox": [
-        0.08743474216979796,
-        0.14108179858607103,
-        0.6007260786442599,
-        0.17088487413194445
-      ],
-      "reading_order": 2,
-      "text": "营收增长稳健，看好微贷复苏持续",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "11",
-      "category": "text_block",
-      "bbox": [
-        0.10450683778146243,
-        0.20232833471053685,
-        0.31425652172630286,
-        0.2252426017043937
-      ],
-      "reading_order": 3,
-      "text": "强烈推荐（维持）",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "18",
-      "category": "text_block",
-      "bbox": [
-        0.10275691744063917,
-        0.24162083813267896,
-        0.2364515967239426,
-        0.26015567616519764
-      ],
-      "reading_order": 4,
-      "text": "股价：7.15元",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "17",
-      "category": "table_caption",
-      "bbox": [
-        0.10446305289369336,
-        0.27395958533653847,
-        0.17234692530329493,
-        0.2885871821998531
-      ],
-      "reading_order": 5,
-      "text": "主要数据",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "15",
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "15",
-      "category": "table",
-      "bbox": [
-        0.10190184440497545,
-        0.2956444895165598,
-        0.3861027927917296,
-        0.46331500191973823
-      ],
-      "reading_order": 6,
-      "text": null,
-      "latex": "\\begin{tabular}{|l|r|r|r|r|} \\hline\n行业 & 银行 \\\\ \\hline\n公司网址 & www.csrcbank.com \\\\ \\hline\n大股东/持股 & 交通银行股份有限公司/9.01\\% \\\\ \\hline\n实际控制人 & \\\\ \\hline\n总股本(百万股) & 2,741 \\\\ \\hline\n流通A股(百万股) & 2,643 \\\\ \\hline\n流通B/H股(百万股) & \\\\ \\hline\n总市值（元） & 196 \\\\ \\hline\n流通A股市值(元) & 189 \\\\ \\hline\n每股净资产(元) & 8.32 \\\\ \\hline\n资产负债率(\\%) & 92.1 \\\\ \\hline\n\\end{tabular}",
-      "html": "<table>\n<tr>\n <th>行业</th>\n <th>银行</th>\n</tr>\n<tr>\n <td>公司网址</td>\n <td>www.csrcbank.com</td>\n</tr>\n<tr>\n <td>大股东/持股</td>\n <td>交通银行股份有限公司/9.01％</td>\n</tr>\n<tr>\n <td>实际控制人</td>\n <td></td>\n</tr>\n<tr>\n <td>总股本(百万股)</td>\n <td>2,741</td>\n</tr>\n<tr>\n <td>流通A股(百万股)</td>\n <td>2,643</td>\n</tr>\n<tr>\n <td>流通B/H股(百万股)</td>\n <td></td>\n</tr>\n<tr>\n <td>总市值（元）</td>\n <td></td>\n</tr>\n<tr>\n <td>流通A股市值(元)</td>\n <td>196</td>\n</tr>\n<tr>\n <td>每股净资产(元)</td>\n <td>189</td>\n</tr>\n<tr>\n <td>资产负债率(%)</td>\n <td>8.32</td>\n</tr>\n<tr>\n <td>资产负债率(%)</td>\n <td>92.1</td>\n</tr>\n</table>",
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "3",
-      "category": "figure_caption",
-      "bbox": [
-        0.10416375935257742,
-        0.46745120317508015,
-        0.18721398298834024,
-        0.4810164492354434
-      ],
-      "reading_order": 7,
-      "text": "行情走势图",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": "7",
-      "truncated_group_id": null,
-      "ignore": false
-    },
+  "notes_1ba14cb325bc448f7201b20502ecf2b5_15": [
     {
       "block_id": "7",
-      "category": "figure",
-      "bbox": [
-        0.12141006331429381,
-        0.4886181953625801,
-        0.36033806469505286,
-        0.6026305630675748
-      ],
-      "reading_order": 8,
-      "text": null,
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "19",
-      "category": "text_block",
-      "bbox": [
-        0.1039243577110083,
-        0.6189942449586004,
-        0.20055754047866314,
-        0.6341899121928419
-      ],
-      "reading_order": 9,
-      "text": "相关研究报告",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "13",
-      "category": "text_block",
-      "bbox": [
-        0.10137705604729055,
-        0.6411506799077611,
-        0.38437650819508246,
-        0.6689841408315668
-      ],
-      "reading_order": 10,
-      "text": "【平安证券】常熟银行（601128.SH）*季报点评*息差表现优于同业，看好微贷复苏*强烈推荐20230420",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "24",
-      "category": "text_block",
-      "bbox": [
-        0.10427468826040491,
-        0.6724082418783209,
-        0.3848610024979126,
-        0.6970652154013589
-      ],
-      "reading_order": 11,
-      "text": "【平安证券】常熟银行（601128.SH）*事项点评*盈利维持快增，存贷扩张积极*强烈推荐20230410",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "23",
-      "category": "text_block",
-      "bbox": [
-        0.10427468826040492,
-        0.7022352259787702,
-        0.38261181360622915,
-        0.7249037338951116
-      ],
-      "reading_order": 12,
-      "text": "【平安证券】常熟银行（601128.SH】*年报点评*盈利维持高增，看好微贷复苏*强烈推荐20230324",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "26",
-      "category": "table_caption",
-      "bbox": [
-        0.10266279116677877,
-        0.7291124708620405,
-        0.1885912824705996,
-        0.7450198146101191
-      ],
-      "reading_order": 13,
-      "text": "证券分析师",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "33",
-      "category": "text_block",
-      "bbox": [
-        0.10245470584804703,
-        0.7562822281293415,
-        0.3573518962878574,
-        0.7897768451627544
-      ],
-      "reading_order": 14,
-      "text": "袁喆奇\n投资咨询资格编号 S1060520080003 YUANZHEQI052@pingan.com.cn",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "35",
-      "category": "text_block",
-      "bbox": [
-        0.10245470584804704,
-        0.7878065735725538,
-        0.3740664661527631,
-        0.822286326401067
-      ],
-      "reading_order": 17,
-      "text": "黄韦涵\n投资咨询资格编号 S1060523070003 HUANGWEIHAN235@pingan.com.cn",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "25",
-      "category": "table_caption",
-      "bbox": [
-        0.10381619373461529,
-        0.8229250109148122,
-        0.17129024395305176,
-        0.8372008322271904
-      ],
-      "reading_order": 20,
-      "text": "研究助理",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "30",
-      "category": "text_block",
-      "bbox": [
-        0.10343425784729296,
-        0.8457099580553008,
-        0.3351167679191789,
-        0.8805180894821808
-      ],
-      "reading_order": 21,
-      "text": "许淼\n一般证券从业资格编号 S1060123020012 XUMlAO533@pingan.com.cn",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "6",
       "category": "title",
       "bbox": [
-        0.4064271310304947,
-        0.2030613956288395,
-        0.4565653175745846,
-        0.21979302300347223
+        0.3522708106905496,
+        0.1645273457203275,
+        0.5998115758198544,
+        0.18916682002717966
       ],
-      "reading_order": 24,
-      "text": "事项：",
+      "reading_order": 1,
+      "text": "笔记三天气与气候",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -6172,15 +5752,141 @@
     },
     {
       "block_id": "9",
+      "category": "title",
+      "bbox": [
+        0.10395648067021572,
+        0.19299962714157892,
+        0.22617973345280995,
+        0.21982927694237342
+      ],
+      "reading_order": 2,
+      "text": "多变的天气",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "3",
+      "category": "title",
+      "bbox": [
+        0.1083770175305968,
+        0.227216799767358,
+        0.2716916188673141,
+        0.25025395747975
+      ],
+      "reading_order": 3,
+      "text": "1. 天气及其影响",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "1",
       "category": "text_block",
       "bbox": [
-        0.40642676223800983,
-        0.2222549047225561,
-        0.9268258915927114,
-        0.27369322165464743
+        0.13393134228341821,
+        0.25389845437097064,
+        0.8434617361533563,
+        0.3492120169012491
       ],
-      "reading_order": 25,
-      "text": "常熟银行发布2023年半年报，上半年公司实现营业收入49.1亿元，同比增长 12.4% ：归母净利润14.5亿元，同比增长 20.8% ；年化ROE 12.40% ，同比提升0.68个百分点。2023年6月末总资产3178亿元，较年初增长 10.4%。",
+      "reading_order": 4,
+      "text": "(1) 含义：是一个地方短时间里阴晴，风雨，冷热等大气状况.\n\t(2) 特点：短时间(时间). 相差大(空间). 变化大(变化）\n\t（3）影响：天气对交通、生活、农业生产、军事等人类活动有着深刻的影响。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "4",
+      "category": "title",
+      "bbox": [
+        0.10214355005011738,
+        0.3828972200507296,
+        0.3340386601332142,
+        0.40634575557941427
+      ],
+      "reading_order": 8,
+      "text": "2. 明天的天气怎么样？",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "2",
+      "category": "text_block",
+      "bbox": [
+        0.07960900968615112,
+        0.41164620356449705,
+        0.9298713601225379,
+        0.6905320128174225
+      ],
+      "reading_order": 9,
+      "text": "（1）天气预报：是气象工作者通过对天气资料的分析，发布将要出现的天气状况。\n\t（2）天气预报的制作过程：\n\t/t 世界各地获取气象信息—卫星传输接收—对信息加工处理—分析判断得出结论一预报\n\t（3）天气预报的形式：电视、报纸、互联网、广播、手机短信、打电话\n\t（4）天气预报的内容：\n\t/t 卫星云图：蓝色表示海洋，绿色表示陆地，白色表示云区\n\t/t 城市天气预报：说明一日内阴晴，风，气温和降水等常规情况、分外还有沙尘景、空气质量、海浪、冰雹、大雾等特殊预报。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "16",
+      "category": "table_caption",
+      "bbox": [
+        0.09324982199231582,
+        0.726328466153311,
+        0.3505447939306166,
+        0.7513092882949589
+      ],
+      "reading_order": 17,
+      "text": "3. 我们需要洁净的空气",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "11",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "11",
+      "category": "table",
+      "bbox": [
+        0.14294783458163499,
+        0.7524929510046527,
+        0.845191712567263,
+        0.9395721309025998
+      ],
+      "reading_order": 18,
+      "text": null,
+      "latex": "\\begin{tabular}{|c|c|c|} \\hline\n空气质量级别 & 空气污染指数 &空气质量状况 \\\\ \\hline\n一级 & 1$\\sim$50 & 优 \\\\ \\hline\n二级 & 51$\\sim$100 & 良 \\\\ \\hline\n三级 & 100$\\sim$200 & 轻度污染 \\\\ \\hline\n四级 & 200$\\sim$300 & 中度污染 \\\\ \\hline\n五级 & 2300 & 重度污染\\\\ \\hline\n\\end{tabular}",
+      "html": "<table>\n<thead>\n<tr>\n <th>空气质量级别</th>\n <th>空气污染指数</th>\n <th>空气质量状况</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>一级</td>\n <td>1~50</td>\n <td>优</td>\n</tr>\n<tr>\n <td>二级</td>\n <td>51~100</td>\n <td>良</td>\n</tr>\n<tr>\n <td>三级</td>\n <td>100~200</td>\n <td>轻度污染</td>\n</tr>\n<tr>\n <td>四级</td>\n <td>200~300</td>\n <td>中度污染</td>\n</tr>\n<tr>\n <td>五级</td>\n <td>2300</td>\n <td>重度污染</td>\n</tr>\n</tbody>\n</table>",
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "19",
+      "category": "header",
+      "bbox": [
+        0.7719456272518831,
+        0.06699310446009374,
+        0.9670684214328809,
+        0.11159404342722987
+      ],
+      "reading_order": -1,
+      "text": "NO. Date",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -6190,15 +5896,35 @@
     },
     {
       "block_id": "12",
-      "category": "title",
+      "category": "page_number",
       "bbox": [
-        0.40635691294137083,
-        0.29167569152310363,
-        0.49712976184856494,
-        0.3093482645148905
+        0.48362172473606685,
+        0.9461179443207673,
+        0.5178357991811643,
+        0.9676444950461693
       ],
-      "reading_order": 26,
-      "text": "平安观点：",
+      "reading_order": -1,
+      "text": "10",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    }
+  ],
+  "notes_f7f010b78016aeebd76e56d9283eb67f_49": [
+    {
+      "block_id": "10",
+      "category": "text_block",
+      "bbox": [
+        0.1531034863858431,
+        0.10679486803569971,
+        0.7375688162716101,
+        0.16815641998700417
+      ],
+      "reading_order": 1,
+      "text": "——Which hotel have you booked for your holiday? (为了度假你预订了哪家旅馆？)",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -6207,16 +5933,52 @@
       "ignore": false
     },
     {
-      "block_id": "0",
+      "block_id": "7",
       "category": "text_block",
       "bbox": [
-        0.404690979807949,
-        0.31365998219714897,
-        0.9379994881724615,
-        0.4707267832576956
+        0.14890875913785911,
+        0.16914612243783184,
+        0.8116756643193269,
+        0.20576511311844897
       ],
-      "reading_order": 27,
-      "text": "盈利表现亮眼，村银贡献持续提升。公司上半年归母净利润同比增长 20.8% ( vs +20.6% ，23Q1），保持快速增长。营业收入实现同比增长 12.4% ( vs +13.3% ，23Q1），增速依然稳健，分项观察边际放缓仍然主要受到息差收窄和规模增长放缓的影响，导致净利息收入同比增速较1季度下滑 2.8个百分点至 14.9% ，与行业趋势一致。不过在二季度利率下行、债市走牛的背景下，公司交易类收入增长表现较好，上半年实现投资收益同比增幅 25.9% (vs - 19.7% ，23Q1），22H1 占比达到 10% 。分板块来看，公司村镇银行业务表现保持强势，上半年实现营收同比增长 22.4% ，占公司营收比重较22年提升2pct至 24% 。",
+      "reading_order": 2,
+      "text": "——The biggest one in Haikou. (海口那家最大的旅馆.)",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "1",
+      "category": "text_block",
+      "bbox": [
+        0.11814742598597665,
+        0.1968577910610017,
+        0.9417122090068302,
+        0.2641575577172711
+      ],
+      "reading_order": 3,
+      "text": "(4) 疑问代词不分单复数，视它所替代的人或事物决定单复数，但是通常用单数; 如果修饰名词，则以名词的单复数为准。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "4",
+      "category": "text_block",
+      "bbox": [
+        0.14890875913785914,
+        0.26019874791396136,
+        0.8004897249913696,
+        0.30176625084871594
+      ],
+      "reading_order": 4,
+      "text": "如：Who is（are）in that playhouse? (谁在游戏房里?)",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -6228,85 +5990,211 @@
       "block_id": "5",
       "category": "text_block",
       "bbox": [
-        0.4035978289864539,
-        0.4870570516993857,
-        0.9289077251699396,
-        0.6818969204894498
+        0.19505075886568288,
+        0.2948383336929236,
+        0.5194429993764436,
+        0.32848821702105835
       ],
-      "reading_order": 28,
-      "text": "- 息差小幅收窄，看好微贷持续复苏。公司上半年年化净息差 3.00% ( vs 3.02% ，23Q1），保持相对稳定，我们按期初期末余额测算2季度单季净息差较1季度环比收窄15BP至 2.78% ，背后可以看到资负两端均有拖累，2季度生息资产收益率环比下降9BP至 4.94% ，计息负债收益率环比抬升7BP至 2.34% ，预计主要与贷款利率的持续下行和存款定期化趋势的延续有关。规模方面，上半年末公司总资产较年初增长 10.4% ，同比增速（ 15.6% ）较1季度（ 18.0% ）有所放缓，其中贷款较年初增长 11.0%，存款较年初增长 13.5% 。不过从信贷增量结构来看，2季度零售端投放力度加大，贡献了 71%的信贷增量（vs 38% ，23Q1），其中个人经营性贷款投放为主要驱动因素，较年初增长 14.0% (vs零售贷款较年初增长 9.8%),展望全年，我们继续看好区域经济修复背景下公司微贷投放的持续复苏。",
+      "reading_order": 5,
+      "text": "What is that? (那是什么?)",
       "latex": null,
       "html": null,
       "image_path": null,
       "parent_block_id": null,
-      "truncated_group_id": "trunc_0",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "11",
+      "category": "text_block",
+      "bbox": [
+        0.19075825718635644,
+        0.3221679626544381,
+        0.5752749215848874,
+        0.35878695333505534
+      ],
+      "reading_order": 6,
+      "text": "What are those? (那些是什么?)",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "6",
+      "category": "text_block",
+      "bbox": [
+        0.18936001477036182,
+        0.3577972508842279,
+        0.7920024960640594,
+        0.39441624156484506
+      ],
+      "reading_order": 7,
+      "text": "What co lours do they have? (它们有\n哪些颜色?)",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "12",
+      "category": "title",
+      "bbox": [
+        0.10590743745946932,
+        0.38623979893209465,
+        0.6400360403694286,
+        0.4198896822602293
+      ],
+      "reading_order": 8,
+      "text": "10. 相互代词：表示相互关系的词叫相互代词。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "13",
+      "category": "text_block",
+      "bbox": [
+        0.10473017886786815,
+        0.42179988056850626,
+        0.9254984770567322,
+        0.5088936962413256
+      ],
+      "reading_order": 9,
+      "text": "each other，one another是相互代词，译为 \"互相”，可以通用。each other表示两者之间，而one another表示许多人之间, 它们有所有格形式: each other's，one another's.",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "0",
+      "category": "text_block",
+      "bbox": [
+        0.1480756937637026,
+        0.5118628035938082,
+        0.8178338110251437,
+        0.5761934628975953
+      ],
+      "reading_order": 10,
+      "text": "如：We must help each other when we ate in trouble. (我们身处困境时要互相帮助.)",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "15",
+      "category": "text_block",
+      "bbox": [
+        0.19841242073951032,
+        0.5761934628975954,
+        0.914312537728775,
+        0.6454726344555198
+      ],
+      "reading_order": 11,
+      "text": "They sat there Without talking to one another/each other. (他们坐在那儿，互相都不说话。)",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
       "ignore": false
     },
     {
       "block_id": "14",
+      "category": "title",
+      "bbox": [
+        0.36252109052930614,
+        0.6680821810865641,
+        0.4953541200487986,
+        0.6987629570622166
+      ],
+      "reading_order": 12,
+      "text": "四. 数 词",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "9",
       "category": "text_block",
       "bbox": [
-        0.4093197917650113,
-        0.6973377195178952,
-        0.9283750413047583,
-        0.7842169867621528
+        0.1055632442420251,
+        0.6968735688974727,
+        0.9263315424308892,
+        0.7572454183979497
       ],
-      "reading_order": 29,
-      "text": "- 资产质量优异，风险抵补能力夯实。2季度末不良率 0.75% ，环比持平，保持近年来最优。前瞻性指标方面，2季度末关注率环比1季度抬升1BP至 0.83% ，仍然位于同业低位，公司整体资产质量处于同业优异水平。拨备方面，2季度拨备覆盖率 550% ，环比提升3pct，保持在同业高位，拨贷比环比持平于 4.12% ，风险抵补能力仍然保持突出。",
+      "reading_order": 13,
+      "text": "1. 分类：数词有基数词和序数词两种, 英语的数词可作句子的主语. 宾语.表语和定语。",
       "latex": null,
       "html": null,
       "image_path": null,
       "parent_block_id": null,
-      "truncated_group_id": "trunc_0",
+      "truncated_group_id": null,
       "ignore": false
     },
     {
-      "block_id": "10",
+      "block_id": "3",
+      "category": "table_caption",
+      "bbox": [
+        0.09857203216205183,
+        0.7562557159471222,
+        0.4117783333448552,
+        0.7889158968244295
+      ],
+      "reading_order": 14,
+      "text": "2. 基数词：表示数目的词。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": "16",
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "16",
       "category": "table",
       "bbox": [
-        0.40538625112112914,
-        0.8101958446013622,
-        0.9300192657194108,
-        0.9475289630074787
+        0.08738609283409458,
+        0.7790188723161545,
+        0.8704018457911028,
+        0.9264845374894513
       ],
-      "reading_order": 30,
+      "reading_order": 15,
       "text": null,
-      "latex": "\\begin{tabular}{|l|l|l|l|l|l|} \\hline\n & 2021A & 2022A & 2023E & 2024E & 2025E \\\\ \\hline\n营业收入(百万元) & 7,655 & 8,809 & 10,122 & 11,775 & 13,727 \\\\ \\hline\nYOY(\\%) & 16.3 & 15.1 & 14.9 & 16.3 & 16.6 \\\\ \\hline\n归母净利润(百万元) & 2,188 & 2,744 & 3,426 & 4,177 & 5,063 \\\\ \\hline\nYOY(\\%) & 21.4 & 25.4 & 24.8 & 21.9 & 21.2 \\\\ \\hline\nROE(\\%) & 11.6 & 13.2 & 15.1 & 16.7 & 18.0 \\\\ \\hline\nEPS(摊薄/元) & 0.80 & 1.00 & 1.25 & 1.52 & 1.85 \\\\ \\hline\nP/E(倍) & 9.0 & 7.1 & 5.7 & 4.7 & 3.9 \\\\ \\hline\nP/B(倍) & 1.0 & 0.9 & 0.8 & 0.7 & 0.7 \\\\ \\hline\n\\end{tabular}",
-      "html": "<table>\n<thead>\n<tr>\n <th></th>\n <th>2021A</th>\n <th>2022A</th>\n <th>2023E</th>\n <th>2024E</th>\n <th>2025E</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>营业收入(百万元)</td>\n <td>7,655</td>\n <td>8,809</td>\n <td>10,122</td>\n <td>11,775</td>\n <td>13,727</td>\n</tr>\n<tr>\n <td>YOY(%)</td>\n <td>16.3</td>\n <td>15.1</td>\n <td>14.9</td>\n <td>16.3</td>\n <td>16.6</td>\n</tr>\n<tr>\n <td>归母净利润(百万元)</td>\n <td>2,188</td>\n <td>2,744</td>\n <td>3,426</td>\n <td>4,177</td>\n <td>5,063</td>\n</tr>\n<tr>\n <td>YOY(%)</td>\n <td>21.4</td>\n <td>25.4</td>\n <td>24.8</td>\n <td>21.9</td>\n <td>21.2</td>\n</tr>\n<tr>\n <td>ROE(%)</td>\n <td>11.6</td>\n <td>13.2</td>\n <td>15.1</td>\n <td>16.7</td>\n <td>18.0</td>\n</tr>\n<tr>\n <td>EPS(摊薄/元)</td>\n <td>0.80</td>\n <td>1.00</td>\n <td>1.25</td>\n <td>1.52</td>\n <td>1.85</td>\n</tr>\n<tr>\n <td>P/E(倍)</td>\n <td>9.0</td>\n <td>7.1</td>\n <td>5.7</td>\n <td>4.7</td>\n <td>3.9</td>\n</tr>\n<tr>\n <td>P/B(倍)</td>\n <td>1.0</td>\n <td>0.9</td>\n <td>0.8</td>\n <td>0.7</td>\n <td>0.7</td>\n</tr>\n</tbody>\n</table>",
+      "latex": "\\begin{tabular}{|l|l|l|l|l|l|} \\hline\n1 one & 5 five & 9 nine & 13 thirteen & 17 seventeen & 30 thirty \\\\ \\hline\n2 two & 6 six & 10 ten & 14 fourteen & 18 eighteen & 40 forty \\\\ \\hline\n3 three & 7 seven & 11 eleven & 15 fifteen & 19 nineteen & 50 fifty \\\\ \\hline\n4 four & 8 eight & 12 twelve & 16 sixteen & 20 twenty & 60 sixty\n\\\\ \\hline\n\\end{tabular}",
+      "html": "<table>\n<thead>\n<tr>\n <th>1 one</th>\n <th>5 five</th>\n <th>9 nine</th>\n <th>13 thirteen</th>\n <th>17 seventeen</th>\n <th>30 thirty</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n <td>2 two</td>\n <td>6 six</td>\n <td>10 ten</td>\n <td>14 fourteen</td>\n <td>18 eighteen</td>\n <td>40 forty</td>\n</tr>\n<tr>\n <td>3 three</td>\n <td>7 seven</td>\n <td>11 eleven</td>\n <td>15 fifteen</td>\n <td>19 nineteen</td>\n <td>50 fifty</td>\n</tr>\n<tr>\n <td>4 four</td>\n <td>8 eight</td>\n <td>12 twelve</td>\n <td>16 sixteen</td>\n <td>20 twenty</td>\n <td>60 sixty</td>\n</tr>\n</tbody>\n</table>",
       "image_path": null,
       "parent_block_id": null,
       "truncated_group_id": null,
       "ignore": false
     },
     {
-      "block_id": "1",
+      "block_id": "2",
       "category": "header",
       "bbox": [
-        0.10553067947802587,
-        0.04113952115050748,
-        0.3191061060234139,
-        0.07625875228490585
+        0.7719441472758424,
+        0.05370102559820661,
+        0.9499022729478896,
+        0.09688804163431541
       ],
       "reading_order": -1,
-      "text": "平安证券",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "20",
-      "category": "header",
-      "bbox": [
-        0.014879982548603682,
-        0.04209636088536661,
-        0.04693138046416504,
-        0.1464712256915259
-      ],
-      "reading_order": -1,
-      "text": "公司报告",
+      "text": "NO. Date",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -6316,69 +6204,15 @@
     },
     {
       "block_id": "8",
-      "category": "header",
+      "category": "page_number",
       "bbox": [
-        0.8876156720519094,
-        0.05039673503647502,
-        0.929572584261707,
-        0.07047399537176148
+        0.47330099964862016,
+        0.9344021570960711,
+        0.5110535448804757,
+        0.9591447183667585
       ],
       "reading_order": -1,
-      "text": "银行",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "4",
-      "category": "header",
-      "bbox": [
-        0.7646724827700151,
-        0.07673699794671475,
-        0.9306696681457703,
-        0.09361932868631477
-      ],
-      "reading_order": -1,
-      "text": "2023 年 08 月 25 日",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "22",
-      "category": "header",
-      "bbox": [
-        0.013966494026316745,
-        0.2568123756552633,
-        0.045109529305674516,
-        0.4172095862842757
-      ],
-      "reading_order": -1,
-      "text": "公 司 半 年 报 点 评",
-      "latex": null,
-      "html": null,
-      "image_path": null,
-      "parent_block_id": null,
-      "truncated_group_id": null,
-      "ignore": false
-    },
-    {
-      "block_id": "21",
-      "category": "header",
-      "bbox": [
-        0.017230529796119,
-        0.5787677162812617,
-        0.05048390889417463,
-        0.6972183261658813
-      ],
-      "reading_order": -1,
-      "text": "证券研究报告",
+      "text": "44",
       "latex": null,
       "html": null,
       "image_path": null,
@@ -6759,6 +6593,172 @@
       ],
       "reading_order": -1,
       "text": "3",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    }
+  ],
+  "yanbaopptmerge_SE05.pdf_7": [
+    {
+      "block_id": "2",
+      "category": "title",
+      "bbox": [
+        0.038295119121433054,
+        0.16045436012729328,
+        0.3159383260755362,
+        0.1955933502704746
+      ],
+      "reading_order": 1,
+      "text": "- Human Factors",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "4",
+      "category": "text_block",
+      "bbox": [
+        0.09203354112967135,
+        0.24506741683033517,
+        0.8580764757695656,
+        0.34515612991813205
+      ],
+      "reading_order": 2,
+      "text": "- the process molds to the needs of the people and team, not the other way around",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "1",
+      "category": "text_block",
+      "bbox": [
+        0.0922741466101696,
+        0.35889294433593766,
+        0.8703284483468037,
+        0.45453318448889596
+      ],
+      "reading_order": 3,
+      "text": "- key traits must exist among the people on an agile team and the team itself:",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "5",
+      "category": "text_block",
+      "bbox": [
+        0.13174807197943447,
+        0.4696505195815927,
+        0.5414524421593832,
+        0.8681845540643757
+      ],
+      "reading_order": 4,
+      "text": "\\t - Competence.\n\\t - Common focus.\n\\t - Collaboration.\n\\t - Decision-making ability.\n\\t - Fuzzy problem-solving ability.\n\\t - Mutual trust and respect.\n\\t - Self-organization.",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "0",
+      "category": "ignore",
+      "bbox": [
+        0.007255857113125582,
+        0.010850409325761803,
+        0.08153907763647752,
+        0.1107121529809605
+      ],
+      "reading_order": -1,
+      "text": null,
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": true
+    },
+    {
+      "block_id": "3",
+      "category": "page_number",
+      "bbox": [
+        0.9293614865471006,
+        0.9231815924787167,
+        0.9398022022987601,
+        0.9446233618770478
+      ],
+      "reading_order": -1,
+      "text": "8",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    }
+  ],
+  "yanbaopptmerge_yanbaoPPT_145": [
+    {
+      "block_id": "2",
+      "category": "title",
+      "bbox": [
+        0.37927467045784363,
+        0.197414530113726,
+        0.6219678231863669,
+        0.25072541414358784
+      ],
+      "reading_order": 1,
+      "text": "暖风熏得游人醉",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "0",
+      "category": "text_block",
+      "bbox": [
+        0.11119557968960905,
+        0.32133383847107494,
+        0.8833734908956643,
+        0.8962617923615642
+      ],
+      "reading_order": 2,
+      "text": "”游人”  指那些忘了国难，苟且偷安，寻欢作乐的南宋统治阶级。诗人面对这不停的歌舞，看着这些“游人们”陶醉其中，不由得表现出自己的感慨之情。其中， '暖风“一语双关，在诗歌中，既指自然界的春风，又指社会上淫靡之风。在诗人看在，正是这股“暖风”把“游人”的头脑吹得如醉如迷，忘记了自己的国家正处于危难之中。",
+      "latex": null,
+      "html": null,
+      "image_path": null,
+      "parent_block_id": null,
+      "truncated_group_id": null,
+      "ignore": false
+    },
+    {
+      "block_id": "1",
+      "category": "header",
+      "bbox": [
+        0.041146487222291105,
+        0.06185957968689369,
+        0.18164528559528365,
+        0.12110389007911809
+      ],
+      "reading_order": -1,
+      "text": "深入赏析",
       "latex": null,
       "html": null,
       "image_path": null,

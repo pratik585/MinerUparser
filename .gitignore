@@ -23,3 +23,10 @@ evaluator_adapter.ipynb
 03_content_and_reading_order_metrics.ipynb
 
 
+
+# Legacy un-namespaced notebook artifacts
+artifacts/matched_pair/*_demo*.json
+artifacts/evaluation/*_demo.json
+artifacts/evaluation/eval_summary_report.txt
+artifacts/evaluation/eval_summary_report.md
+artifacts/evaluation/eval_page_scoreboard.csv

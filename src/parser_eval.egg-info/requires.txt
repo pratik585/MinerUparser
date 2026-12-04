@@ -1,0 +1,7 @@
+numpy
+scipy
+pyyaml
+pylatexenc
+beautifulsoup4
+rapidfuzz
+apted

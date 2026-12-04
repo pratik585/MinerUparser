@@ -1,0 +1,7 @@
+LICENSE
+pyproject.toml
+src/parser_eval.egg-info/PKG-INFO
+src/parser_eval.egg-info/SOURCES.txt
+src/parser_eval.egg-info/dependency_links.txt
+src/parser_eval.egg-info/requires.txt
+src/parser_eval.egg-info/top_level.txt
