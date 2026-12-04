@@ -18,4 +18,8 @@ dataset
 smoke_test
 file_transfer.ipynb
 run_mineru.py
+evaluator_adapter.ipynb
+02_block_alignment_and_metrics.ipynb
+03_content_and_reading_order_metrics.ipynb
+
 
