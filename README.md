@@ -100,6 +100,7 @@ paths:
 ```powershell
 # Standard evaluation run (exports JSON, MD, CSV, and TXT scoreboards)
 python scripts/run_eval.py --config configs/eval_config.yaml
+python scripts/run_eval.py --config configs/eval_config.yaml --diagnostics
 ```
 
 ### 4. Generated Outputs
