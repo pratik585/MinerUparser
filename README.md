@@ -62,25 +62,6 @@ MinerUparser/
 └── pyproject.toml
 
 
-## MinerU Benchmark Results (OmniDocBench 18-Page Demo Set)
-
-Evaluated in `end_to_end_penalty_adjusted` mode, where unmatched active ground-truth blocks incur worst-case penalties (`EditDist = 1.0`, `TEDS = 0.0`) to reflect true end-to-end RAG ingestion completeness:
-
-### Corpus-Wide Summary
-
-| Metric | Score | Complement / Notes |
-| :--- | :---: | :--- |
-| **Spatial Layout F1 ↑** | **`0.9900`** | `346 TP`, `3 FN`, `4 FP` (`Precision = 98.86%`, `Recall = 99.14%`, `mIoU = 0.8928`) |
-| **Bidirectional Split Merges** | **`41`** | `23` Pred (`M -> 1`) + `18` GT (`1 -> M`) granularity mismatches resolved |
-| **Text Edit Dist (Block Avg) ↓** | **`0.1797`** | Text Similarity ↑: **`82.03%`** (`311` blocks evaluated) |
-| **Text Edit Dist (Char-Weighted) ↓** | **`0.2296`** | Text Similarity ↑: **`77.04%`** |
-| **Table TEDS (Full) ↑** | **`0.9728`** | **`97.28%`** combined HTML grid + cell content accuracy (`10` tables) |
-| **Table TEDS-S (Structure) ↑** | **`0.9850`** | **`98.50%`** pure cell/span topology accuracy |
-| **Table Content Edit Dist ↓** | **`0.0215`** | Linearized cell content similarity ↑: **`97.85%`** |
-| **Reading Order Edit Dist ↓** | **`0.0665`** | Reading order similarity ↑: **`93.35%`** |
-| **Reading Order Kendall's $\tau$ ↑** | **`0.9167`** | Rank correlation across main-body layout flow |
-| **Partial Composite (Text + Table) ↑** | **`89.66 / 100`** | Formula CDM excluded on Windows |
-
 > **Full Reports:** See [`artifacts/evaluation/eval_summary_report_mineru.md`](artifacts/evaluation/eval_summary_report_mineru.md) for per-category and per-page tables, or [`artifacts/evaluation/eval_page_scoreboard_mineru.csv`](artifacts/evaluation/eval_page_scoreboard_mineru.csv) for flat tabular metrics.
 
 ---
@@ -97,3 +78,28 @@ cd MinerUparser
 uv venv
 .venv\Scripts\activate
 uv pip install -e .
+cd MinerUparser
+
+### 2. Configure Inputs & Thresholds
+Verify paths and IoU/diagnostic thresholds in configs/eval_config.yaml:
+
+parser_name: "mineru"
+
+paths:
+  ground_truth_file: "OmniDocBench_demo.json"
+  predictions_dir: "middle_json_of_all_demo_dataset_files"
+  artifacts_dir: "artifacts"
+
+### 3. Run the End-to-End Evaluation PipelineExecute all three stages (Ingestion $\rightarrow$ Bidirectional Spatial Alignment $\rightarrow$ Normalization & Metric Scoring) from a single CLI command:
+# Standard evaluation run (exports JSON, MD, CSV, and TXT scoreboards)
+python scripts/run_eval.py --config configs/eval_config.yaml
+
+
+### 4. Generated Outputs
+Running scripts/run_eval.py writes namespaced artifacts under artifacts/:
+
+artifacts/canonical_blocks/ — Stage 1 normalized Ground Truth and parser DocumentBlock JSONs
+
+artifacts/matched_pair/ — Stage 2 aligned pairs and Stage 3 payload-normalized JSONs
+
+artifacts/evaluation/ — Final scoreboards (eval_results_mineru.json, eval_summary_report_mineru.md, eval_page_scoreboard_mineru.csv, and eval_summary_report_mineru.txt)
