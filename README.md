@@ -52,8 +52,48 @@ MinerUparser/
 │       └── reporting/
 │           ├── exporters.py           # JSON, TXT, Markdown & CSV scoreboard exporters
 │           └── diagnostics.py         # Outlier page & reading-order swap drill-down
+
+
+
 ├── artifacts/
 │   ├── canonical_blocks/              # Stage 1 normalized GT & parser block JSONs
 │   ├── matched_pair/                  # Stage 2 & 3 aligned & payload-normalized JSONs
 │   └── evaluation/                    # Final scoreboards (JSON, MD, CSV, TXT)
 └── pyproject.toml
+
+
+## MinerU Benchmark Results (OmniDocBench 18-Page Demo Set)
+
+Evaluated in `end_to_end_penalty_adjusted` mode, where unmatched active ground-truth blocks incur worst-case penalties (`EditDist = 1.0`, `TEDS = 0.0`) to reflect true end-to-end RAG ingestion completeness:
+
+### Corpus-Wide Summary
+
+| Metric | Score | Complement / Notes |
+| :--- | :---: | :--- |
+| **Spatial Layout F1 ↑** | **`0.9900`** | `346 TP`, `3 FN`, `4 FP` (`Precision = 98.86%`, `Recall = 99.14%`, `mIoU = 0.8928`) |
+| **Bidirectional Split Merges** | **`41`** | `23` Pred (`M -> 1`) + `18` GT (`1 -> M`) granularity mismatches resolved |
+| **Text Edit Dist (Block Avg) ↓** | **`0.1797`** | Text Similarity ↑: **`82.03%`** (`311` blocks evaluated) |
+| **Text Edit Dist (Char-Weighted) ↓** | **`0.2296`** | Text Similarity ↑: **`77.04%`** |
+| **Table TEDS (Full) ↑** | **`0.9728`** | **`97.28%`** combined HTML grid + cell content accuracy (`10` tables) |
+| **Table TEDS-S (Structure) ↑** | **`0.9850`** | **`98.50%`** pure cell/span topology accuracy |
+| **Table Content Edit Dist ↓** | **`0.0215`** | Linearized cell content similarity ↑: **`97.85%`** |
+| **Reading Order Edit Dist ↓** | **`0.0665`** | Reading order similarity ↑: **`93.35%`** |
+| **Reading Order Kendall's $\tau$ ↑** | **`0.9167`** | Rank correlation across main-body layout flow |
+| **Partial Composite (Text + Table) ↑** | **`89.66 / 100`** | Formula CDM excluded on Windows |
+
+> **Full Reports:** See [`artifacts/evaluation/eval_summary_report_mineru.md`](artifacts/evaluation/eval_summary_report_mineru.md) for per-category and per-page tables, or [`artifacts/evaluation/eval_page_scoreboard_mineru.csv`](artifacts/evaluation/eval_page_scoreboard_mineru.csv) for flat tabular metrics.
+
+---
+
+## Quickstart
+
+### 1. Environment Setup (`uv` + Python 3.11+)
+Clone the repository, create an isolated virtual environment, and install `parser-eval` in editable mode:
+
+```powershell
+git clone [https://github.com/pratik585/MinerUparser.git](https://github.com/pratik585/MinerUparser.git)
+cd MinerUparser
+
+uv venv
+.venv\Scripts\activate
+uv pip install -e .
