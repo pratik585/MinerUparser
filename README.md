@@ -61,6 +61,7 @@ MinerUparser/
 │   └── evaluation/                    # Final scoreboards (JSON, MD, CSV, TXT)
 └── pyproject.toml
 
+```
 
 > **Full Reports:** See [`artifacts/evaluation/eval_summary_report_mineru.md`](artifacts/evaluation/eval_summary_report_mineru.md) for per-category and per-page tables, or [`artifacts/evaluation/eval_page_scoreboard_mineru.csv`](artifacts/evaluation/eval_page_scoreboard_mineru.csv) for flat tabular metrics.
 
