@@ -93,7 +93,7 @@ paths:
   predictions_dir: "middle_json_of_all_demo_dataset_files"
   artifacts_dir: "artifacts"
 
-
+```
 
 ### 3. Run the End-to-End Evaluation PipelineExecute all three stages (Ingestion $\rightarrow$ Bidirectional Spatial Alignment $\rightarrow$ Normalization & Metric Scoring) from a single CLI command:
 # Standard evaluation run (exports JSON, MD, CSV, and TXT scoreboards)
