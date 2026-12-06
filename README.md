@@ -81,6 +81,8 @@ uv venv
 uv pip install -e .
 cd MinerUparser
 
+```
+
 ### 2. Configure Inputs & Thresholds
 Verify paths and IoU/diagnostic thresholds in configs/eval_config.yaml:
 
@@ -91,10 +93,13 @@ paths:
   predictions_dir: "middle_json_of_all_demo_dataset_files"
   artifacts_dir: "artifacts"
 
+
+
 ### 3. Run the End-to-End Evaluation PipelineExecute all three stages (Ingestion $\rightarrow$ Bidirectional Spatial Alignment $\rightarrow$ Normalization & Metric Scoring) from a single CLI command:
 # Standard evaluation run (exports JSON, MD, CSV, and TXT scoreboards)
 python scripts/run_eval.py --config configs/eval_config.yaml
 
+```
 
 ### 4. Generated Outputs
 Running scripts/run_eval.py writes namespaced artifacts under artifacts/:
