@@ -1,0 +1,145 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.032,
+            0.156,
+            0.321,
+            0.202
+          ],
+          "level": 2,
+          "content": "• Human Factors"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.086,
+            0.241,
+            0.862,
+            0.345
+          ],
+          "content": "\\- the process molds to the needs of the people and team, not the other way around"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.086,
+            0.359,
+            0.873,
+            0.459
+          ],
+          "content": "• key traits must exist among the people on an agile team and the team itself:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.47,
+            0.341,
+            0.51
+          ],
+          "content": "\\- Competence."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.527,
+            0.369,
+            0.567
+          ],
+          "content": "\\- Common focus."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.586,
+            0.346,
+            0.626
+          ],
+          "content": "\\- Collaboration."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.644,
+            0.466,
+            0.687
+          ],
+          "content": "\\- Decision-making ability."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.701,
+            0.537,
+            0.747
+          ],
+          "content": "\\- Fuzzy problem-solving ability."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.761,
+            0.481,
+            0.803
+          ],
+          "content": "\\- Mutual trust and respect."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.819,
+            0.392,
+            0.863
+          ],
+          "content": "\\- Self-organization."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.926,
+            0.921,
+            0.943,
+            0.947
+          ],
+          "content": "8"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 720.0,
+          "height_pt": 540.0
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

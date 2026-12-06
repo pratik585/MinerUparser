@@ -15,7 +15,6 @@ smoke_test/predictions
 decommisioned
 dataset
 2_image_test
-smoke_test
 file_transfer.ipynb
 run_mineru.py
 evaluator_adapter.ipynb
