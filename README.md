@@ -86,26 +86,24 @@ cd MinerUparser
 ### 2. Configure Inputs & Thresholds
 Verify paths and IoU/diagnostic thresholds in configs/eval_config.yaml:
 
+```yaml
 parser_name: "mineru"
 
 paths:
   ground_truth_file: "OmniDocBench_demo.json"
   predictions_dir: "middle_json_of_all_demo_dataset_files"
   artifacts_dir: "artifacts"
-
 ```
 
 ### 3. Run the End-to-End Evaluation PipelineExecute all three stages (Ingestion $\rightarrow$ Bidirectional Spatial Alignment $\rightarrow$ Normalization & Metric Scoring) from a single CLI command:
+
+```powershell
 # Standard evaluation run (exports JSON, MD, CSV, and TXT scoreboards)
 python scripts/run_eval.py --config configs/eval_config.yaml
-
 ```
 
 ### 4. Generated Outputs
 Running scripts/run_eval.py writes namespaced artifacts under artifacts/:
-
-artifacts/canonical_blocks/ — Stage 1 normalized Ground Truth and parser DocumentBlock JSONs
-
-artifacts/matched_pair/ — Stage 2 aligned pairs and Stage 3 payload-normalized JSONs
-
-artifacts/evaluation/ — Final scoreboards (eval_results_mineru.json, eval_summary_report_mineru.md, eval_page_scoreboard_mineru.csv, and eval_summary_report_mineru.txt)
+* `artifacts/canonical_blocks/` — Stage 1 normalized Ground Truth and parser DocumentBlock JSONs
+* `artifacts/matched_pair/` — Stage 2 aligned pairs and Stage 3 payload-normalized JSONs
+* `artifacts/evaluation/` — Final scoreboards (eval_results_mineru.json, eval_summary_report_mineru.md, eval_page_scoreboard_mineru.csv, and eval_summary_report_mineru.txt)
