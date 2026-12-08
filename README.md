@@ -1,6 +1,6 @@
 # Document Parser Evaluation Engine (`parser-eval`)
 
-An end-to-end, adapter-driven Python evaluation harness for benchmarking document intelligence and PDF parsing engines (starting with **MinerU**) against **OmniDocBench** ground-truth annotations.
+An end-to-end, adapter-driven Python evaluation harness for benchmarking document intelligence and PDF parsing engines (starting with **MinerU**) against **OmniDocBench** ground-truth annotations. This project uses the 18 scanned pdf images from OmniDocBench's demo dataset folder. 
 
 Unlike naive evaluation scripts that only score matched blocks—artificially inflating accuracy when a parser drops difficult headers, captions, or footnotes—this engine enforces **end-to-end penalty-adjusted scoring**, bidirectional spatial granularity alignment, and automated failure-mode diagnostics to inform production RAG ingestion routing.
 
